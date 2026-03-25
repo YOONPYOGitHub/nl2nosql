@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520" font-family="'Segoe UI',system-ui,sans-serif">
+  <defs>
+    <filter id="shadow" x="-4%" y="-4%" width="108%" height="108%">
+      <feDropShadow dx="1" dy="2" stdDeviation="2" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4F86F7"/>
+      <stop offset="100%" stop-color="#3B6FD4"/>
+    </linearGradient>
+    <linearGradient id="greenGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#34A853"/>
+      <stop offset="100%" stop-color="#2D8F47"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#E09500"/>
+    </linearGradient>
+    <linearGradient id="purpleGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#7340DB"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="520" rx="12" fill="#FAFBFC"/>
+
+  <!-- Title -->
+  <text x="450" y="36" text-anchor="middle" font-size="18" font-weight="700" fill="#1a1a2e">NL2NoSQL — System Architecture</text>
+
+  <!-- User -->
+  <rect x="30" y="200" width="120" height="60" rx="30" fill="#E8EAF6" stroke="#5C6BC0" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="90" y="225" text-anchor="middle" font-size="11" font-weight="600" fill="#303F9F">👤 User</text>
+  <text x="90" y="242" text-anchor="middle" font-size="10" fill="#5C6BC0">자연어 질문</text>
+
+  <!-- NL2NoSQL Processor (big box) -->
+  <rect x="190" y="60" width="500" height="400" rx="10" fill="white" stroke="#CBD5E1" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="440" y="86" text-anchor="middle" font-size="14" font-weight="700" fill="#1E293B">NL2NoSQL Processor</text>
+
+  <!-- Stage 1: Schema Manager -->
+  <rect x="215" y="104" width="200" height="70" rx="8" fill="url(#blueGrad)" filter="url(#shadow)"/>
+  <text x="315" y="128" text-anchor="middle" font-size="11" font-weight="600" fill="white">Stage 1 · Schema Manager</text>
+  <text x="315" y="145" text-anchor="middle" font-size="9" fill="#E0E7FF">필드 별칭 · 샘플 문서 · TTL 캐시</text>
+  <text x="315" y="160" text-anchor="middle" font-size="9" fill="#E0E7FF">시스템 프롬프트 동적 생성</text>
+
+  <!-- Stage 2: LLM Processing -->
+  <rect x="215" y="190" width="200" height="70" rx="8" fill="url(#greenGrad)" filter="url(#shadow)"/>
+  <text x="315" y="214" text-anchor="middle" font-size="11" font-weight="600" fill="white">Stage 2 · LLM Processing</text>
+  <text x="315" y="231" text-anchor="middle" font-size="9" fill="#D1FAE5">의도 분석 · 도구 선택</text>
+  <text x="315" y="246" text-anchor="middle" font-size="9" fill="#D1FAE5">MongoDB 쿼리 생성 (Tool Calling)</text>
+
+  <!-- Stage 3: Tool Execution -->
+  <rect x="215" y="276" width="200" height="70" rx="8" fill="url(#orangeGrad)" filter="url(#shadow)"/>
+  <text x="315" y="300" text-anchor="middle" font-size="11" font-weight="600" fill="white">Stage 3 · Tool Execution</text>
+  <text x="315" y="317" text-anchor="middle" font-size="9" fill="#FEF3C7">별칭 해석 · 프로젝션 화이트리스트</text>
+  <text x="315" y="332" text-anchor="middle" font-size="9" fill="#FEF3C7">MongoDB 쿼리 실행</text>
+
+  <!-- Stage 4: Reflection -->
+  <rect x="455" y="190" width="210" height="156" rx="8" fill="url(#purpleGrad)" filter="url(#shadow)"/>
+  <text x="560" y="214" text-anchor="middle" font-size="11" font-weight="600" fill="white">Stage 4 · Reflection</text>
+  <text x="560" y="234" text-anchor="middle" font-size="9" fill="#EDE9FE">Multi-Perspective 품질 평가</text>
+  <text x="560" y="252" text-anchor="middle" font-size="9" fill="#EDE9FE">✓ Intent Alignment</text>
+  <text x="560" y="266" text-anchor="middle" font-size="9" fill="#EDE9FE">✓ Parameter Correctness</text>
+  <text x="560" y="280" text-anchor="middle" font-size="9" fill="#EDE9FE">✓ Logic Consistency</text>
+  <text x="560" y="294" text-anchor="middle" font-size="9" fill="#EDE9FE">✓ Result Validity</text>
+  <line x1="475" y1="310" x2="645" y2="310" stroke="#C4B5FD" stroke-width="0.8"/>
+  <text x="560" y="328" text-anchor="middle" font-size="9" font-weight="600" fill="#FDE68A">≥ 0.85 → Pass | &lt; 0.85 → Refine</text>
+
+  <!-- Stage 5: Re-execution -->
+  <rect x="455" y="362" width="210" height="70" rx="8" fill="#F1F5F9" stroke="#94A3B8" stroke-width="1" filter="url(#shadow)"/>
+  <text x="560" y="386" text-anchor="middle" font-size="11" font-weight="600" fill="#475569">Stage 5 · Re-execution</text>
+  <text x="560" y="403" text-anchor="middle" font-size="9" fill="#64748B">Refine · Alternative · Fallback</text>
+  <text x="560" y="418" text-anchor="middle" font-size="9" fill="#64748B">개선된 쿼리로 재실행</text>
+
+  <!-- Azure OpenAI -->
+  <rect x="730" y="130" width="140" height="90" rx="8" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="800" y="155" text-anchor="middle" font-size="11" font-weight="700" fill="#0369A1">Azure OpenAI</text>
+  <text x="800" y="172" text-anchor="middle" font-size="9" fill="#0284C7">gpt-5.3-chat (Main)</text>
+  <text x="800" y="186" text-anchor="middle" font-size="9" fill="#0284C7">gpt-5-mini (Reflection)</text>
+  <text x="800" y="200" text-anchor="middle" font-size="9" fill="#0284C7">Entra ID Auth</text>
+
+  <!-- Cosmos DB -->
+  <rect x="730" y="300" width="140" height="80" rx="8" fill="#ECFDF5" stroke="#059669" stroke-width="1.5" filter="url(#shadow)"/>
+  <text x="800" y="325" text-anchor="middle" font-size="11" font-weight="700" fill="#047857">Cosmos DB</text>
+  <text x="800" y="342" text-anchor="middle" font-size="9" fill="#059669">for MongoDB</text>
+  <text x="800" y="358" text-anchor="middle" font-size="9" fill="#059669">products · schema_registry</text>
+
+  <!-- Arrows -->
+  <!-- User → Processor -->
+  <line x1="150" y1="230" x2="190" y2="230" stroke="#5C6BC0" stroke-width="1.5" marker-end="url(#arrowBlue)"/>
+  <!-- S1 → S2 -->
+  <line x1="315" y1="174" x2="315" y2="190" stroke="#94A3B8" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+  <!-- S2 → S3 -->
+  <line x1="315" y1="260" x2="315" y2="276" stroke="#94A3B8" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+  <!-- S3 → S4 -->
+  <path d="M415 310 H435 V290 H455" fill="none" stroke="#94A3B8" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+  <!-- S4 → S5 -->
+  <line x1="560" y1="346" x2="560" y2="362" stroke="#94A3B8" stroke-width="1.2" marker-end="url(#arrowGray)"/>
+  <!-- S5 → S3 (loop back) -->
+  <path d="M455 400 H440 V312 H455" fill="none" stroke="#F59E0B" stroke-width="1" stroke-dasharray="4 3" marker-end="url(#arrowOrange)"/>
+
+  <!-- Processor → Azure OpenAI -->
+  <line x1="665" y1="180" x2="730" y2="180" stroke="#0284C7" stroke-width="1.2" marker-end="url(#arrowCyan)"/>
+  <!-- Processor → Cosmos DB -->
+  <line x1="665" y1="335" x2="730" y2="335" stroke="#059669" stroke-width="1.2" marker-end="url(#arrowGreen2)"/>
+
+  <!-- Arrow markers -->
+  <defs>
+    <marker id="arrowGray" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#94A3B8"/></marker>
+    <marker id="arrowBlue" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#5C6BC0"/></marker>
+    <marker id="arrowOrange" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#F59E0B"/></marker>
+    <marker id="arrowCyan" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#0284C7"/></marker>
+    <marker id="arrowGreen2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#059669"/></marker>
+  </defs>
+</svg>

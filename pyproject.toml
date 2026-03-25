@@ -1,0 +1,12 @@
+[project]
+name = "nl2nosql-notebook"
+version = "0.1.0"
+description = "NL2NoSQL 노트북 환경"
+requires-python = ">=3.10"
+dependencies = [
+    "openai>=1.0.0",
+    "pymongo>=4.0.0",
+    "python-dotenv>=1.0.0",
+    "ipykernel>=6.0.0",
+    "azure-identity>=1.15.0",
+]

@@ -1,0 +1,4103 @@
+[
+  {
+    "aisc_yn": "Y",
+    "color": "블루",
+    "created_at": "2024-12-31T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 74,
+    "ctg_rank_rating": 37,
+    "ctg_rank_recommend": 21,
+    "disp_clsf_nm_list": "IT>모니터>오디세이 G",
+    "disp": [
+      "안전",
+      "인증",
+      "강화"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/LS7505.jpg",
+    "estm_score": 3.7,
+    "goods_id": "LS7505-001",
+    "goods_nm": "오디세이 G LS7505 (블루)",
+    "imported_at": "2024-12-31T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "LS7505",
+    "model_name": "오디세이 G LS7505 (블루)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/LS7505/",
+    "product_category": [
+      "IT",
+      "모니터",
+      "오디세이 G"
+    ],
+    "record_index": 1,
+    "release_date": "2021-05-11",
+    "review_content": "",
+    "review_num": 1081,
+    "sale_prc": 1525000.0,
+    "sale_prc1": 1677500.0,
+    "sale_prc2": 1372500.0,
+    "sale_prc3": 1830000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "패널 타입": "VA",
+        "해상도": "2560 x 1440",
+        "화면 크기": "32 인치",
+        "베젤": "슬림",
+        "색상": "블랙"
+      },
+      "성능": {
+        "주사율": "165Hz",
+        "응답속도": "1ms",
+        "명암비": "3000:1",
+        "밝기": "350cd/m²"
+      },
+      "연결성": {
+        "HDMI 포트": "2개",
+        "DP 포트": "1개",
+        "USB 허브": "지원",
+        "오디오 출력": "지원"
+      },
+      "스마트 기능": {
+        "SmartThings 연동": "지원",
+        "Bixby 지원": "미지원"
+      }
+    },
+    "stock_qty": 469,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 115466.0
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "베이지",
+    "created_at": "2024-10-09T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 99,
+    "ctg_rank_rating": 35,
+    "ctg_rank_recommend": 68,
+    "disp_clsf_nm_list": "생활가전>청소기>비스포크 제트",
+    "disp": [
+      "스마트",
+      "스마트싱스",
+      "지원"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/VS8100.jpg",
+    "estm_score": 4.0,
+    "goods_id": "VS8100-002",
+    "goods_nm": "비스포크 제트 VS8100 (베이지)",
+    "imported_at": "2024-10-09T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "VS8100",
+    "model_name": "비스포크 제트 VS8100 (베이지)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/VS8100/",
+    "product_category": [
+      "생활가전",
+      "청소기",
+      "비스포크 제트"
+    ],
+    "record_index": 2,
+    "release_date": "2025-07-18",
+    "review_content": "",
+    "review_num": 3529,
+    "sale_prc": 1161000.0,
+    "sale_prc1": 1277100.0,
+    "sale_prc2": 1044900.0,
+    "sale_prc3": 1393200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "타입": "스틱형",
+        "색상": "화이트",
+        "무게": "2.5kg"
+      },
+      "성능": {
+        "흡입력": "210W",
+        "배터리 사용 시간": "60분",
+        "충전 시간": "3시간",
+        "소음": "72dB"
+      },
+      "편의 기능": {
+        "먼지통 용량": "0.8L",
+        "LED 라이트": "지원",
+        "셀프 스탠딩": "지원"
+      },
+      "스마트 기능": {
+        "SmartThings 연동": "지원",
+        "Bixby 지원": "지원"
+      }
+    },
+    "stock_qty": 386,
+    "usp_desc": "올인원 연결",
+    "web_cd_dc_amt": 130979.11
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "실버",
+    "created_at": "2024-01-16T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 16,
+    "ctg_rank_rating": 70,
+    "ctg_rank_recommend": 40,
+    "disp_clsf_nm_list": "주방가전>오븐>비스포크 오븐",
+    "disp": [
+      "용량",
+      "냉동실 용량",
+      "200 L"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/NQ9698.jpg",
+    "estm_score": 4.9,
+    "goods_id": "NQ9698-003",
+    "goods_nm": "비스포크 오븐 NQ9698 (실버)",
+    "imported_at": "2024-01-16T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "NQ9698",
+    "model_name": "비스포크 오븐 NQ9698 (실버)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/NQ9698/",
+    "product_category": [
+      "주방가전",
+      "오븐",
+      "비스포크 오븐"
+    ],
+    "record_index": 3,
+    "release_date": "2025-02-26",
+    "review_content": "",
+    "review_num": 65,
+    "sale_prc": 1765000.0,
+    "sale_prc1": 1941500.0,
+    "sale_prc2": 1588500.0,
+    "sale_prc3": 2118000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "설치 타입": "빌트인",
+        "용량": "70L",
+        "색상": "스테인리스",
+        "디스플레이": "LED"
+      },
+      "성능": {
+        "최대 온도": "250도",
+        "조리 모드": "멀티모드",
+        "예열 시간": "5분"
+      },
+      "편의 기능": {
+        "자동세척": "지원",
+        "타이머": "지원",
+        "도어락": "지원"
+      },
+      "스마트 기능": {
+        "WiFi": "지원",
+        "SmartThings": "지원"
+      }
+    },
+    "stock_qty": 468,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 25592.31
+  },
+  {
+    "aisc_yn": "N",
+    "color": "바이올렛",
+    "created_at": "2025-05-07T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 82,
+    "ctg_rank_rating": 22,
+    "ctg_rank_recommend": 64,
+    "disp_clsf_nm_list": "생활가전>에어컨>무풍에어컨",
+    "disp": [
+      "성능",
+      "주사율",
+      "120 Hz"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/AF9867.jpg",
+    "estm_score": 3.8,
+    "goods_id": "AF9867-004",
+    "goods_nm": "무풍에어컨 AF9867 (바이올렛)",
+    "imported_at": "2025-05-07T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AF9867",
+    "model_name": "무풍에어컨 AF9867 (바이올렛)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/AF9867/",
+    "product_category": [
+      "생활가전",
+      "에어컨",
+      "무풍에어컨"
+    ],
+    "record_index": 4,
+    "release_date": "2023-08-11",
+    "review_content": "",
+    "review_num": 1867,
+    "sale_prc": 1361000.0,
+    "sale_prc1": 1497100.0,
+    "sale_prc2": 1224900.0,
+    "sale_prc3": 1633200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "냉방 면적": "33㎡",
+        "냉방 능력": "6.5kW",
+        "에너지 효율등급": "1등급"
+      },
+      "냉매 정보": {
+        "냉매 종류": "R32",
+        "냉매 충전량": "0.78kg"
+      },
+      "소음": {
+        "실내기 소음": "35dB",
+        "실외기 소음": "48dB"
+      },
+      "스마트 기능": {
+        "WiFi 제어": "지원",
+        "음성 인식": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "설치 형태": "스탠드형"
+      }
+    },
+    "stock_qty": 205,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 72995.59
+  },
+  {
+    "aisc_yn": "N",
+    "color": "핑크",
+    "created_at": "2023-05-19T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 98,
+    "ctg_rank_rating": 45,
+    "ctg_rank_recommend": 11,
+    "disp_clsf_nm_list": "모바일>태블릿>갤럭시 탭",
+    "disp": [
+      "설치",
+      "벽걸이",
+      "가능"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/SM-T9275.jpg",
+    "estm_score": 3.9,
+    "goods_id": "SM-T9275-005",
+    "goods_nm": "갤럭시 탭 SM-T9275 (핑크)",
+    "imported_at": "2023-05-19T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-T9275",
+    "model_name": "갤럭시 탭 SM-T9275 (핑크)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-T9275/",
+    "product_category": [
+      "모바일",
+      "태블릿",
+      "갤럭시 탭"
+    ],
+    "record_index": 5,
+    "release_date": "2021-01-01",
+    "review_content": "",
+    "review_num": 4355,
+    "sale_prc": 1281000.0,
+    "sale_prc1": 1409100.0,
+    "sale_prc2": 1152900.0,
+    "sale_prc3": 1537200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "디스플레이": "12.4인치 AMOLED",
+        "무게": "610g",
+        "색상": "그라파이트"
+      },
+      "성능": {
+        "CPU": "Snapdragon 8 Gen 2",
+        "RAM": "8GB",
+        "저장 용량": "256GB"
+      },
+      "연결성": {
+        "WiFi": "6E",
+        "블루투스": "5.2",
+        "5G": "지원"
+      },
+      "기타": {
+        "펜 지원": "S Pen 포함",
+        "운영체제": "Android 13"
+      }
+    },
+    "stock_qty": 240,
+    "usp_desc": "메탈쿨링",
+    "web_cd_dc_amt": 15381.83
+  },
+  {
+    "aisc_yn": "N",
+    "color": "블루",
+    "created_at": "2024-10-09T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 66,
+    "ctg_rank_rating": 34,
+    "ctg_rank_recommend": 84,
+    "disp_clsf_nm_list": "생활가전>냉장고>비스포크 냉장고",
+    "disp": [
+      "용량",
+      "냉동실 용량",
+      "300 L"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/RR8458.jpg",
+    "estm_score": 4.9,
+    "goods_id": "RR8458-006",
+    "goods_nm": "비스포크 냉장고 RR8458 (블루)",
+    "imported_at": "2024-10-09T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR8458",
+    "model_name": "비스포크 냉장고 RR8458 (블루)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/RR8458/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "비스포크 냉장고"
+    ],
+    "record_index": 6,
+    "release_date": "2024-11-04",
+    "review_content": "",
+    "review_num": 3651,
+    "sale_prc": 471000.0,
+    "sale_prc1": 518100.0,
+    "sale_prc2": 423900.0,
+    "sale_prc3": 565200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 454,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 113466.83
+  },
+  {
+    "aisc_yn": "N",
+    "color": "바이올렛",
+    "created_at": "2024-05-25T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 88,
+    "ctg_rank_rating": 20,
+    "ctg_rank_recommend": 76,
+    "disp_clsf_nm_list": "생활가전>공기청정기>비스포크 큐브",
+    "disp": [
+      "스마트",
+      "Bixby",
+      "지원"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/AX6225.jpg",
+    "estm_score": 4.8,
+    "goods_id": "AX6225-007",
+    "goods_nm": "비스포크 큐브 AX6225 (바이올렛)",
+    "imported_at": "2024-05-25T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AX6225",
+    "model_name": "비스포크 큐브 AX6225 (바이올렛)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/AX6225/",
+    "product_category": [
+      "생활가전",
+      "공기청정기",
+      "비스포크 큐브"
+    ],
+    "record_index": 7,
+    "release_date": "2024-08-27",
+    "review_content": "",
+    "review_num": 3829,
+    "sale_prc": 1540000.0,
+    "sale_prc1": 1694000.0,
+    "sale_prc2": 1386000.0,
+    "sale_prc3": 1848000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "크기": "360 x 783 x 293 mm",
+        "색상": "화이트",
+        "무게": "12.2kg"
+      },
+      "성능": {
+        "적용 면적": "60㎡",
+        "소음": "21~48dB",
+        "정화방식": "HEPA + 탈취"
+      },
+      "스마트 기능": {
+        "WiFi": "지원",
+        "SmartThings": "지원"
+      },
+      "편의 기능": {
+        "필터 교체 알림": "지원",
+        "공기질 표시": "LED"
+      }
+    },
+    "stock_qty": 471,
+    "usp_desc": "메탈쿨링",
+    "web_cd_dc_amt": 143675.57
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그린",
+    "created_at": "2023-12-07T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 2,
+    "ctg_rank_rating": 32,
+    "ctg_rank_recommend": 64,
+    "disp_clsf_nm_list": "TV/오디오>TV>네오 QLED",
+    "disp": [
+      "설치",
+      "설치 타입",
+      "스탠드"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/QN3069.jpg",
+    "estm_score": 4.0,
+    "goods_id": "QN3069-008",
+    "goods_nm": "네오 QLED QN3069 (그린)",
+    "imported_at": "2023-12-07T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "QN3069",
+    "model_name": "네오 QLED QN3069 (그린)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/QN3069/",
+    "product_category": [
+      "TV/오디오",
+      "TV",
+      "네오 QLED"
+    ],
+    "record_index": 8,
+    "release_date": "2024-12-01",
+    "review_content": "",
+    "review_num": 2129,
+    "sale_prc": 1574000.0,
+    "sale_prc1": 1731400.0,
+    "sale_prc2": 1416600.0,
+    "sale_prc3": 1888800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "모델 연도": "2024년",
+        "화면 크기": "65인치",
+        "해상도": "4K UHD",
+        "디스플레이": "OLED",
+        "화면 형태": "평면"
+      },
+      "사운드": {
+        "스피커 출력": "40 W",
+        "채널 구성": "2.1채널",
+        "음향 기술": "돌비 Atmos",
+        "Q-심포니": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen OS",
+        "앱 지원": "넷플릭스, YouTube 등",
+        "IoT 연동": "스마트싱스 지원",
+        "모바일 미러링": "지원"
+      }
+    },
+    "stock_qty": 34,
+    "usp_desc": "저소음",
+    "web_cd_dc_amt": 108402.22
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "실버",
+    "created_at": "2024-08-04T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 21,
+    "ctg_rank_rating": 88,
+    "ctg_rank_recommend": 14,
+    "disp_clsf_nm_list": "모바일>스마트폰>갤럭시 Z(폴더블)",
+    "disp": [
+      "디자인",
+      "패널",
+      "N/A"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/SM-S1025.jpg",
+    "estm_score": 3.7,
+    "goods_id": "SM-S1025-009",
+    "goods_nm": "갤럭시 Z(폴더블) SM-S1025 (실버)",
+    "imported_at": "2024-08-04T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-S1025",
+    "model_name": "갤럭시 Z(폴더블) SM-S1025 (실버)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/SM-S1025/",
+    "product_category": [
+      "모바일",
+      "스마트폰",
+      "갤럭시 Z(폴더블)"
+    ],
+    "record_index": 9,
+    "release_date": "2021-02-22",
+    "review_content": "",
+    "review_num": 136,
+    "sale_prc": 904000.0,
+    "sale_prc1": 994400.0,
+    "sale_prc2": 813600.0,
+    "sale_prc3": 1084800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "크기": "6.5인치",
+        "종류": "AMOLED",
+        "해상도": "FHD+",
+        "주사율": "120Hz"
+      },
+      "카메라": {
+        "후면 카메라": "1억800만 + 1200만 + 1000만 화소",
+        "전면 카메라": "1000만 화소"
+      },
+      "성능": {
+        "프로세서": "Exynos 2200",
+        "RAM": "12GB",
+        "저장용량": "256GB"
+      },
+      "배터리": {
+        "용량": "4500mAh",
+        "고속충전": "지원",
+        "무선충전": "지원"
+      },
+      "연결성": {
+        "5G": "지원",
+        "WiFi": "Wi-Fi 6",
+        "Bluetooth": "5.2"
+      }
+    },
+    "stock_qty": 352,
+    "usp_desc": "메탈쿨링",
+    "web_cd_dc_amt": 13259.53
+  },
+  {
+    "aisc_yn": "N",
+    "color": "바이올렛",
+    "created_at": "2025-02-06T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 85,
+    "ctg_rank_rating": 45,
+    "ctg_rank_recommend": 83,
+    "disp_clsf_nm_list": "모바일>스마트폰>갤럭시 Z(폴더블)",
+    "disp": [
+      "스마트",
+      "블루투스",
+      "지원"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-S6969.jpg",
+    "estm_score": 4.7,
+    "goods_id": "SM-S6969-010",
+    "goods_nm": "갤럭시 Z(폴더블) SM-S6969 (바이올렛)",
+    "imported_at": "2025-02-06T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-S6969",
+    "model_name": "갤럭시 Z(폴더블) SM-S6969 (바이올렛)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/SM-S6969/",
+    "product_category": [
+      "모바일",
+      "스마트폰",
+      "갤럭시 Z(폴더블)"
+    ],
+    "record_index": 10,
+    "release_date": "2022-03-01",
+    "review_content": "",
+    "review_num": 412,
+    "sale_prc": 2237000.0,
+    "sale_prc1": 2460700.0,
+    "sale_prc2": 2013300.0,
+    "sale_prc3": 2684400.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "크기": "6.5인치",
+        "종류": "AMOLED",
+        "해상도": "FHD+",
+        "주사율": "120Hz"
+      },
+      "카메라": {
+        "후면 카메라": "1억800만 + 1200만 + 1000만 화소",
+        "전면 카메라": "1000만 화소"
+      },
+      "성능": {
+        "프로세서": "Exynos 2200",
+        "RAM": "12GB",
+        "저장용량": "256GB"
+      },
+      "배터리": {
+        "용량": "4500mAh",
+        "고속충전": "지원",
+        "무선충전": "지원"
+      },
+      "연결성": {
+        "5G": "지원",
+        "WiFi": "Wi-Fi 6",
+        "Bluetooth": "5.2"
+      }
+    },
+    "stock_qty": 351,
+    "usp_desc": "슬림 디자인",
+    "web_cd_dc_amt": 145184.96
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "그레이",
+    "created_at": "2024-08-20T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 61,
+    "ctg_rank_rating": 45,
+    "ctg_rank_recommend": 69,
+    "disp_clsf_nm_list": "IT>모니터>오디세이 G",
+    "disp": [
+      "성능",
+      "소비전력",
+      "70 kWh"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/LS3252.jpg",
+    "estm_score": 3.8,
+    "goods_id": "LS3252-011",
+    "goods_nm": "오디세이 G LS3252 (그레이)",
+    "imported_at": "2024-08-20T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "LS3252",
+    "model_name": "오디세이 G LS3252 (그레이)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/LS3252/",
+    "product_category": [
+      "IT",
+      "모니터",
+      "오디세이 G"
+    ],
+    "record_index": 11,
+    "release_date": "2021-09-29",
+    "review_content": "",
+    "review_num": 4814,
+    "sale_prc": 1280000.0,
+    "sale_prc1": 1408000.0,
+    "sale_prc2": 1152000.0,
+    "sale_prc3": 1536000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "패널 타입": "VA",
+        "해상도": "2560 x 1440",
+        "화면 크기": "32 인치",
+        "베젤": "슬림",
+        "색상": "블랙"
+      },
+      "성능": {
+        "주사율": "165Hz",
+        "응답속도": "1ms",
+        "명암비": "3000:1",
+        "밝기": "350cd/m²"
+      },
+      "연결성": {
+        "HDMI 포트": "2개",
+        "DP 포트": "1개",
+        "USB 허브": "지원",
+        "오디오 출력": "지원"
+      },
+      "스마트 기능": {
+        "SmartThings 연동": "지원",
+        "Bixby 지원": "미지원"
+      }
+    },
+    "stock_qty": 425,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 124993.83
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "화이트",
+    "created_at": "2025-03-09T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 30,
+    "ctg_rank_rating": 60,
+    "ctg_rank_recommend": 72,
+    "disp_clsf_nm_list": "모바일>스마트폰>갤럭시 Z(폴더블)",
+    "disp": [
+      "안전",
+      "인증",
+      "안전"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-S2414.jpg",
+    "estm_score": 4.4,
+    "goods_id": "SM-S2414-012",
+    "goods_nm": "갤럭시 Z(폴더블) SM-S2414 (화이트)",
+    "imported_at": "2025-03-09T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-S2414",
+    "model_name": "갤럭시 Z(폴더블) SM-S2414 (화이트)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-S2414/",
+    "product_category": [
+      "모바일",
+      "스마트폰",
+      "갤럭시 Z(폴더블)"
+    ],
+    "record_index": 12,
+    "release_date": "2021-11-17",
+    "review_content": "",
+    "review_num": 3231,
+    "sale_prc": 1590000.0,
+    "sale_prc1": 1749000.0,
+    "sale_prc2": 1431000.0,
+    "sale_prc3": 1908000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "크기": "6.5인치",
+        "종류": "AMOLED",
+        "해상도": "FHD+",
+        "주사율": "120Hz"
+      },
+      "카메라": {
+        "후면 카메라": "1억800만 + 1200만 + 1000만 화소",
+        "전면 카메라": "1000만 화소"
+      },
+      "성능": {
+        "프로세서": "Exynos 2200",
+        "RAM": "12GB",
+        "저장용량": "256GB"
+      },
+      "배터리": {
+        "용량": "4500mAh",
+        "고속충전": "지원",
+        "무선충전": "지원"
+      },
+      "연결성": {
+        "5G": "지원",
+        "WiFi": "Wi-Fi 6",
+        "Bluetooth": "5.2"
+      }
+    },
+    "stock_qty": 115,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 35891.65
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그레이",
+    "created_at": "2024-10-16T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 24,
+    "ctg_rank_rating": 42,
+    "ctg_rank_recommend": 15,
+    "disp_clsf_nm_list": "TV/오디오>사운드바>Q-시리즈",
+    "disp": [
+      "디자인",
+      "색상",
+      "레드"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/HW-Q4125.jpg",
+    "estm_score": 4.7,
+    "goods_id": "HW-Q4125-013",
+    "goods_nm": "Q-시리즈 HW-Q4125 (그레이)",
+    "imported_at": "2024-10-16T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "HW-Q4125",
+    "model_name": "Q-시리즈 HW-Q4125 (그레이)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/HW-Q4125/",
+    "product_category": [
+      "TV/오디오",
+      "사운드바",
+      "Q-시리즈"
+    ],
+    "record_index": 13,
+    "release_date": "2025-07-28",
+    "review_content": "",
+    "review_num": 3086,
+    "sale_prc": 1626000.0,
+    "sale_prc1": 1788600.0,
+    "sale_prc2": 1463400.0,
+    "sale_prc3": 1951200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "화면 크기": "65인치",
+        "해상도": "4K UHD (3840x2160)",
+        "디스플레이 유형": "QLED",
+        "주사율": "120Hz",
+        "HDR": "HDR10+",
+        "밝기": "500니트"
+      },
+      "오디오": {
+        "사운드 출력": "60W 4.2채널",
+        "사운드 기술": "Dolby Atmos"
+      },
+      "입출력": {
+        "HDMI 포트 수": 4,
+        "USB 포트 수": 2,
+        "이더넷": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen",
+        "음성인식": "지원",
+        "WiFi 연결": "Wi-Fi 6 지원"
+      },
+      "디자인": {
+        "베젤 디자인": "슬림",
+        "스탠드 타입": "중앙형",
+        "VESA 마운트 지원": "100x100mm"
+      }
+    },
+    "stock_qty": 235,
+    "usp_desc": "즉시가열",
+    "web_cd_dc_amt": 388.86
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "블랙",
+    "created_at": "2024-08-19T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 27,
+    "ctg_rank_rating": 73,
+    "ctg_rank_recommend": 6,
+    "disp_clsf_nm_list": "생활가전>세탁기>버블세탁기",
+    "disp": [
+      "안전",
+      "보호",
+      "적합"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/WW2799.jpg",
+    "estm_score": 4.5,
+    "goods_id": "WW2799-014",
+    "goods_nm": "버블세탁기 WW2799 (블랙)",
+    "imported_at": "2024-08-19T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "WW2799",
+    "model_name": "버블세탁기 WW2799 (블랙)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/WW2799/",
+    "product_category": [
+      "생활가전",
+      "세탁기",
+      "버블세탁기"
+    ],
+    "record_index": 14,
+    "release_date": "2025-04-19",
+    "review_content": "",
+    "review_num": 3680,
+    "sale_prc": 1667000.0,
+    "sale_prc1": 1833700.0,
+    "sale_prc2": 1500300.0,
+    "sale_prc3": 2000400.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "세탁 용량": "21 kg",
+        "세탁 방식": "드럼 세탁기",
+        "모터": "디지털 인버터 DD 모터",
+        "최대 회전속도": "1200 RPM"
+      },
+      "주요 기능": {
+        "버블 세탁": "지원",
+        "AI 세탁": "지원",
+        "스팀 살균": "지원"
+      }
+    },
+    "stock_qty": 486,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 125919.0
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그레이",
+    "created_at": "2023-10-17T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 21,
+    "ctg_rank_rating": 77,
+    "ctg_rank_recommend": 52,
+    "disp_clsf_nm_list": "생활가전>에어컨>무풍에어컨",
+    "disp": [
+      "안전",
+      "차단",
+      "안전"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/AF6422.jpg",
+    "estm_score": 4.6,
+    "goods_id": "AF6422-015",
+    "goods_nm": "무풍에어컨 AF6422 (그레이)",
+    "imported_at": "2023-10-17T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AF6422",
+    "model_name": "무풍에어컨 AF6422 (그레이)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/AF6422/",
+    "product_category": [
+      "생활가전",
+      "에어컨",
+      "무풍에어컨"
+    ],
+    "record_index": 15,
+    "release_date": "2023-03-29",
+    "review_content": "",
+    "review_num": 871,
+    "sale_prc": 2355000.0,
+    "sale_prc1": 2590500.0,
+    "sale_prc2": 2119500.0,
+    "sale_prc3": 2826000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "냉방 면적": "33㎡",
+        "냉방 능력": "6.5kW",
+        "에너지 효율등급": "1등급"
+      },
+      "냉매 정보": {
+        "냉매 종류": "R32",
+        "냉매 충전량": "0.78kg"
+      },
+      "소음": {
+        "실내기 소음": "35dB",
+        "실외기 소음": "48dB"
+      },
+      "스마트 기능": {
+        "WiFi 제어": "지원",
+        "음성 인식": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "설치 형태": "스탠드형"
+      }
+    },
+    "stock_qty": 271,
+    "usp_desc": "메탈쿨링",
+    "web_cd_dc_amt": 10317.41
+  },
+  {
+    "aisc_yn": "N",
+    "color": "실버",
+    "created_at": "2023-04-27T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 94,
+    "ctg_rank_rating": 64,
+    "ctg_rank_recommend": 24,
+    "disp_clsf_nm_list": "모바일>오디오>갤럭시 버즈",
+    "disp": [
+      "성능",
+      "냉각방식",
+      "직냉식"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/SM-B7178.jpg",
+    "estm_score": 3.6,
+    "goods_id": "SM-B7178-016",
+    "goods_nm": "갤럭시 버즈 SM-B7178 (실버)",
+    "imported_at": "2023-04-27T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-B7178",
+    "model_name": "갤럭시 버즈 SM-B7178 (실버)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/SM-B7178/",
+    "product_category": [
+      "모바일",
+      "오디오",
+      "갤럭시 버즈"
+    ],
+    "record_index": 16,
+    "release_date": "2022-01-25",
+    "review_content": "",
+    "review_num": 4030,
+    "sale_prc": 1216000.0,
+    "sale_prc1": 1337600.0,
+    "sale_prc2": 1094400.0,
+    "sale_prc3": 1459200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "출력": "150 W",
+        "채널": "2채널",
+        "방수 등급": "IPX4"
+      },
+      "스마트 기능": {
+        "전용 앱": "SmartThings 지원",
+        "EQ 설정": "앱 연동 조절"
+      }
+    },
+    "stock_qty": 351,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 25546.61
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "레드",
+    "created_at": "2023-11-02T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 64,
+    "ctg_rank_rating": 41,
+    "ctg_rank_recommend": 66,
+    "disp_clsf_nm_list": "생활가전>청소기>비스포크 제트",
+    "disp": [
+      "성능",
+      "소비전력",
+      "24 kWh"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/VS4290.jpg",
+    "estm_score": 3.7,
+    "goods_id": "VS4290-017",
+    "goods_nm": "비스포크 제트 VS4290 (레드)",
+    "imported_at": "2023-11-02T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "VS4290",
+    "model_name": "비스포크 제트 VS4290 (레드)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/VS4290/",
+    "product_category": [
+      "생활가전",
+      "청소기",
+      "비스포크 제트"
+    ],
+    "record_index": 17,
+    "release_date": "2023-08-26",
+    "review_content": "",
+    "review_num": 3260,
+    "sale_prc": 1812000.0,
+    "sale_prc1": 1993200.0,
+    "sale_prc2": 1630800.0,
+    "sale_prc3": 2174400.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "타입": "스틱형",
+        "색상": "화이트",
+        "무게": "2.5kg"
+      },
+      "성능": {
+        "흡입력": "210W",
+        "배터리 사용 시간": "60분",
+        "충전 시간": "3시간",
+        "소음": "72dB"
+      },
+      "편의 기능": {
+        "먼지통 용량": "0.8L",
+        "LED 라이트": "지원",
+        "셀프 스탠딩": "지원"
+      },
+      "스마트 기능": {
+        "SmartThings 연동": "지원",
+        "Bixby 지원": "지원"
+      }
+    },
+    "stock_qty": 313,
+    "usp_desc": "저소음",
+    "web_cd_dc_amt": 41683.63
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "블루",
+    "created_at": "2023-05-16T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 47,
+    "ctg_rank_rating": 78,
+    "ctg_rank_recommend": 96,
+    "disp_clsf_nm_list": "생활가전>냉장고>비스포크 냉장고",
+    "disp": [
+      "용량",
+      "전체 용량",
+      "870 L"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/RR8404.jpg",
+    "estm_score": 3.8,
+    "goods_id": "RR8404-018",
+    "goods_nm": "비스포크 냉장고 RR8404 (블루)",
+    "imported_at": "2023-05-16T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR8404",
+    "model_name": "비스포크 냉장고 RR8404 (블루)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/RR8404/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "비스포크 냉장고"
+    ],
+    "record_index": 18,
+    "release_date": "2024-09-24",
+    "review_content": "",
+    "review_num": 1635,
+    "sale_prc": 783000.0,
+    "sale_prc1": 861300.0,
+    "sale_prc2": 704700.0,
+    "sale_prc3": 939600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 309,
+    "usp_desc": "저소음",
+    "web_cd_dc_amt": 75317.0
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "화이트",
+    "created_at": "2023-05-03T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 33,
+    "ctg_rank_rating": 5,
+    "ctg_rank_recommend": 78,
+    "disp_clsf_nm_list": "TV/오디오>TV>OLED",
+    "disp": [
+      "용량",
+      "냉장실 용량",
+      "300 L"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/QN5814.jpg",
+    "estm_score": 4.0,
+    "goods_id": "QN5814-019",
+    "goods_nm": "OLED QN5814 (화이트)",
+    "imported_at": "2023-05-03T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "QN5814",
+    "model_name": "OLED QN5814 (화이트)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/QN5814/",
+    "product_category": [
+      "TV/오디오",
+      "TV",
+      "OLED"
+    ],
+    "record_index": 19,
+    "release_date": "2022-04-12",
+    "review_content": "",
+    "review_num": 1970,
+    "sale_prc": 1360000.0,
+    "sale_prc1": 1496000.0,
+    "sale_prc2": 1224000.0,
+    "sale_prc3": 1632000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "모델 연도": "2024년",
+        "화면 크기": "65인치",
+        "해상도": "4K UHD",
+        "디스플레이": "OLED",
+        "화면 형태": "평면"
+      },
+      "사운드": {
+        "스피커 출력": "40 W",
+        "채널 구성": "2.1채널",
+        "음향 기술": "돌비 Atmos",
+        "Q-심포니": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen OS",
+        "앱 지원": "넷플릭스, YouTube 등",
+        "IoT 연동": "스마트싱스 지원",
+        "모바일 미러링": "지원"
+      }
+    },
+    "stock_qty": 250,
+    "usp_desc": "즉시가열",
+    "web_cd_dc_amt": 119218.6
+  },
+  {
+    "aisc_yn": "N",
+    "color": "바이올렛",
+    "created_at": "2023-07-02T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 71,
+    "ctg_rank_rating": 64,
+    "ctg_rank_recommend": 9,
+    "disp_clsf_nm_list": "IT>모니터>스마트 모니터",
+    "disp": [
+      "설치",
+      "빌트인",
+      "불가"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/LS1902.jpg",
+    "estm_score": 4.4,
+    "goods_id": "LS1902-020",
+    "goods_nm": "스마트 모니터 LS1902 (바이올렛)",
+    "imported_at": "2023-07-02T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "LS1902",
+    "model_name": "스마트 모니터 LS1902 (바이올렛)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/LS1902/",
+    "product_category": [
+      "IT",
+      "모니터",
+      "스마트 모니터"
+    ],
+    "record_index": 20,
+    "release_date": "2025-03-03",
+    "review_content": "",
+    "review_num": 1276,
+    "sale_prc": 2509000.0,
+    "sale_prc1": 2759900.0,
+    "sale_prc2": 2258100.0,
+    "sale_prc3": 3010800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "패널 타입": "VA",
+        "해상도": "2560 x 1440",
+        "화면 크기": "32 인치",
+        "베젤": "슬림",
+        "색상": "블랙"
+      },
+      "성능": {
+        "주사율": "165Hz",
+        "응답속도": "1ms",
+        "명암비": "3000:1",
+        "밝기": "350cd/m²"
+      },
+      "연결성": {
+        "HDMI 포트": "2개",
+        "DP 포트": "1개",
+        "USB 허브": "지원",
+        "오디오 출력": "지원"
+      },
+      "스마트 기능": {
+        "SmartThings 연동": "지원",
+        "Bixby 지원": "미지원"
+      }
+    },
+    "stock_qty": 90,
+    "usp_desc": "올인원 연결",
+    "web_cd_dc_amt": 28708.46
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "블랙",
+    "created_at": "2024-04-19T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 61,
+    "ctg_rank_rating": 42,
+    "ctg_rank_recommend": 96,
+    "disp_clsf_nm_list": "생활가전>냉장고>비스포크 냉장고",
+    "disp": [
+      "설치",
+      "빌트인",
+      "가능"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/RR1088.jpg",
+    "estm_score": 4.7,
+    "goods_id": "RR1088-021",
+    "goods_nm": "비스포크 냉장고 RR1088 (블랙)",
+    "imported_at": "2024-04-19T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR1088",
+    "model_name": "비스포크 냉장고 RR1088 (블랙)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/RR1088/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "비스포크 냉장고"
+    ],
+    "record_index": 21,
+    "release_date": "2023-05-06",
+    "review_content": "",
+    "review_num": 3908,
+    "sale_prc": 761000.0,
+    "sale_prc1": 837100.0,
+    "sale_prc2": 684900.0,
+    "sale_prc3": 913200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 196,
+    "usp_desc": "초고속 충전",
+    "web_cd_dc_amt": 41487.55
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "그린",
+    "created_at": "2023-09-28T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 45,
+    "ctg_rank_rating": 74,
+    "ctg_rank_recommend": 84,
+    "disp_clsf_nm_list": "모바일>태블릿>갤럭시 탭",
+    "disp": [
+      "용량",
+      "배터리 용량",
+      "284 mAh"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/SM-T2095.jpg",
+    "estm_score": 4.0,
+    "goods_id": "SM-T2095-022",
+    "goods_nm": "갤럭시 탭 SM-T2095 (그린)",
+    "imported_at": "2023-09-28T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-T2095",
+    "model_name": "갤럭시 탭 SM-T2095 (그린)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-T2095/",
+    "product_category": [
+      "모바일",
+      "태블릿",
+      "갤럭시 탭"
+    ],
+    "record_index": 22,
+    "release_date": "2025-02-08",
+    "review_content": "",
+    "review_num": 3043,
+    "sale_prc": 1899000.0,
+    "sale_prc1": 2088900.0,
+    "sale_prc2": 1709100.0,
+    "sale_prc3": 2278800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "디스플레이": "12.4인치 AMOLED",
+        "무게": "610g",
+        "색상": "그라파이트"
+      },
+      "성능": {
+        "CPU": "Snapdragon 8 Gen 2",
+        "RAM": "8GB",
+        "저장 용량": "256GB"
+      },
+      "연결성": {
+        "WiFi": "6E",
+        "블루투스": "5.2",
+        "5G": "지원"
+      },
+      "기타": {
+        "펜 지원": "S Pen 포함",
+        "운영체제": "Android 13"
+      }
+    },
+    "stock_qty": 350,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 126491.38
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "핑크",
+    "created_at": "2025-04-24T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 16,
+    "ctg_rank_rating": 20,
+    "ctg_rank_recommend": 44,
+    "disp_clsf_nm_list": "모바일>스마트폰>갤럭시 Z(폴더블)",
+    "disp": [
+      "용량",
+      "저장용량",
+      "1024 GB"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-S2501.jpg",
+    "estm_score": 4.4,
+    "goods_id": "SM-S2501-023",
+    "goods_nm": "갤럭시 Z(폴더블) SM-S2501 (핑크)",
+    "imported_at": "2025-04-24T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-S2501",
+    "model_name": "갤럭시 Z(폴더블) SM-S2501 (핑크)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/SM-S2501/",
+    "product_category": [
+      "모바일",
+      "스마트폰",
+      "갤럭시 Z(폴더블)"
+    ],
+    "record_index": 23,
+    "release_date": "2022-12-19",
+    "review_content": "",
+    "review_num": 2873,
+    "sale_prc": 1008000.0,
+    "sale_prc1": 1108800.0,
+    "sale_prc2": 907200.0,
+    "sale_prc3": 1209600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "크기": "6.5인치",
+        "종류": "AMOLED",
+        "해상도": "FHD+",
+        "주사율": "120Hz"
+      },
+      "카메라": {
+        "후면 카메라": "1억800만 + 1200만 + 1000만 화소",
+        "전면 카메라": "1000만 화소"
+      },
+      "성능": {
+        "프로세서": "Exynos 2200",
+        "RAM": "12GB",
+        "저장용량": "256GB"
+      },
+      "배터리": {
+        "용량": "4500mAh",
+        "고속충전": "지원",
+        "무선충전": "지원"
+      },
+      "연결성": {
+        "5G": "지원",
+        "WiFi": "Wi-Fi 6",
+        "Bluetooth": "5.2"
+      }
+    },
+    "stock_qty": 47,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 5721.52
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "그린",
+    "created_at": "2023-08-29T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 48,
+    "ctg_rank_rating": 48,
+    "ctg_rank_recommend": 31,
+    "disp_clsf_nm_list": "모바일>태블릿>갤럭시 탭",
+    "disp": [
+      "스마트",
+      "UWB",
+      "지원"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-T7258.jpg",
+    "estm_score": 4.3,
+    "goods_id": "SM-T7258-024",
+    "goods_nm": "갤럭시 탭 SM-T7258 (그린)",
+    "imported_at": "2023-08-29T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-T7258",
+    "model_name": "갤럭시 탭 SM-T7258 (그린)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-T7258/",
+    "product_category": [
+      "모바일",
+      "태블릿",
+      "갤럭시 탭"
+    ],
+    "record_index": 24,
+    "release_date": "2025-08-15",
+    "review_content": "",
+    "review_num": 3546,
+    "sale_prc": 1877000.0,
+    "sale_prc1": 2064700.0,
+    "sale_prc2": 1689300.0,
+    "sale_prc3": 2252400.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "디스플레이": "12.4인치 AMOLED",
+        "무게": "610g",
+        "색상": "그라파이트"
+      },
+      "성능": {
+        "CPU": "Snapdragon 8 Gen 2",
+        "RAM": "8GB",
+        "저장 용량": "256GB"
+      },
+      "연결성": {
+        "WiFi": "6E",
+        "블루투스": "5.2",
+        "5G": "지원"
+      },
+      "기타": {
+        "펜 지원": "S Pen 포함",
+        "운영체제": "Android 13"
+      }
+    },
+    "stock_qty": 60,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 83586.43
+  },
+  {
+    "aisc_yn": "N",
+    "color": "레드",
+    "created_at": "2024-08-04T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 76,
+    "ctg_rank_rating": 83,
+    "ctg_rank_recommend": 14,
+    "disp_clsf_nm_list": "주방가전>오븐>비스포크 오븐",
+    "disp": [
+      "성능",
+      "충전속도",
+      "45 W"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/NQ9062.jpg",
+    "estm_score": 3.6,
+    "goods_id": "NQ9062-025",
+    "goods_nm": "비스포크 오븐 NQ9062 (레드)",
+    "imported_at": "2024-08-04T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "NQ9062",
+    "model_name": "비스포크 오븐 NQ9062 (레드)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/NQ9062/",
+    "product_category": [
+      "주방가전",
+      "오븐",
+      "비스포크 오븐"
+    ],
+    "record_index": 25,
+    "release_date": "2023-07-12",
+    "review_content": "",
+    "review_num": 3463,
+    "sale_prc": 996000.0,
+    "sale_prc1": 1095600.0,
+    "sale_prc2": 896400.0,
+    "sale_prc3": 1195200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "설치 타입": "빌트인",
+        "용량": "70L",
+        "색상": "스테인리스",
+        "디스플레이": "LED"
+      },
+      "성능": {
+        "최대 온도": "250도",
+        "조리 모드": "멀티모드",
+        "예열 시간": "5분"
+      },
+      "편의 기능": {
+        "자동세척": "지원",
+        "타이머": "지원",
+        "도어락": "지원"
+      },
+      "스마트 기능": {
+        "WiFi": "지원",
+        "SmartThings": "지원"
+      }
+    },
+    "stock_qty": 20,
+    "usp_desc": "슬림 디자인",
+    "web_cd_dc_amt": 39247.88
+  },
+  {
+    "aisc_yn": "N",
+    "color": "골드",
+    "created_at": "2025-03-15T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 12,
+    "ctg_rank_rating": 13,
+    "ctg_rank_recommend": 66,
+    "disp_clsf_nm_list": "생활가전>냉장고>양문형 냉장고",
+    "disp": [
+      "설치",
+      "스탠드",
+      "가능"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/RR4836.jpg",
+    "estm_score": 4.8,
+    "goods_id": "RR4836-026",
+    "goods_nm": "양문형 냉장고 RR4836 (골드)",
+    "imported_at": "2025-03-15T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR4836",
+    "model_name": "양문형 냉장고 RR4836 (골드)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/RR4836/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "양문형 냉장고"
+    ],
+    "record_index": 26,
+    "release_date": "2023-08-06",
+    "review_content": "",
+    "review_num": 3994,
+    "sale_prc": 1465000.0,
+    "sale_prc1": 1611500.0,
+    "sale_prc2": 1318500.0,
+    "sale_prc3": 1758000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 339,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 144728.32
+  },
+  {
+    "aisc_yn": "N",
+    "color": "골드",
+    "created_at": "2023-08-30T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 50,
+    "ctg_rank_rating": 46,
+    "ctg_rank_recommend": 29,
+    "disp_clsf_nm_list": "TV/오디오>사운드바>Q-시리즈",
+    "disp": [
+      "성능",
+      "에너지등급",
+      "1등급"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/HW-Q3084.jpg",
+    "estm_score": 4.1,
+    "goods_id": "HW-Q3084-027",
+    "goods_nm": "Q-시리즈 HW-Q3084 (골드)",
+    "imported_at": "2023-08-30T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "HW-Q3084",
+    "model_name": "Q-시리즈 HW-Q3084 (골드)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/HW-Q3084/",
+    "product_category": [
+      "TV/오디오",
+      "사운드바",
+      "Q-시리즈"
+    ],
+    "record_index": 27,
+    "release_date": "2025-06-16",
+    "review_content": "",
+    "review_num": 2207,
+    "sale_prc": 1975000.0,
+    "sale_prc1": 2172500.0,
+    "sale_prc2": 1777500.0,
+    "sale_prc3": 2370000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "화면 크기": "65인치",
+        "해상도": "4K UHD (3840x2160)",
+        "디스플레이 유형": "QLED",
+        "주사율": "120Hz",
+        "HDR": "HDR10+",
+        "밝기": "500니트"
+      },
+      "오디오": {
+        "사운드 출력": "60W 4.2채널",
+        "사운드 기술": "Dolby Atmos"
+      },
+      "입출력": {
+        "HDMI 포트 수": 4,
+        "USB 포트 수": 2,
+        "이더넷": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen",
+        "음성인식": "지원",
+        "WiFi 연결": "Wi-Fi 6 지원"
+      },
+      "디자인": {
+        "베젤 디자인": "슬림",
+        "스탠드 타입": "중앙형",
+        "VESA 마운트 지원": "100x100mm"
+      }
+    },
+    "stock_qty": 63,
+    "usp_desc": "초고속 충전",
+    "web_cd_dc_amt": 73352.07
+  },
+  {
+    "aisc_yn": "N",
+    "color": "핑크",
+    "created_at": "2024-09-06T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 4,
+    "ctg_rank_rating": 85,
+    "ctg_rank_recommend": 26,
+    "disp_clsf_nm_list": "생활가전>건조기>그랑데 건조기",
+    "disp": [
+      "용량",
+      "저장용량",
+      "256 GB"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/DV8629.jpg",
+    "estm_score": 4.3,
+    "goods_id": "DV8629-028",
+    "goods_nm": "그랑데 건조기 DV8629 (핑크)",
+    "imported_at": "2024-09-06T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "DV8629",
+    "model_name": "그랑데 건조기 DV8629 (핑크)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/DV8629/",
+    "product_category": [
+      "생활가전",
+      "건조기",
+      "그랑데 건조기"
+    ],
+    "record_index": 28,
+    "release_date": "2023-09-24",
+    "review_content": "",
+    "review_num": 4517,
+    "sale_prc": 1957000.0,
+    "sale_prc1": 2152700.0,
+    "sale_prc2": 1761300.0,
+    "sale_prc3": 2348400.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "건조 용량": "16 kg",
+        "건조 방식": "히트펌프",
+        "모터": "인버터",
+        "콘덴서": "자동 세척"
+      },
+      "주요 기능": {
+        "AI 건조": "지원",
+        "구김 방지": "지원",
+        "예약 건조": "지원"
+      }
+    },
+    "stock_qty": 113,
+    "usp_desc": "올인원 연결",
+    "web_cd_dc_amt": 120170.59
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "실버",
+    "created_at": "2024-08-30T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 81,
+    "ctg_rank_rating": 68,
+    "ctg_rank_recommend": 6,
+    "disp_clsf_nm_list": "모바일>웨어러블>갤럭시 워치",
+    "disp": [
+      "안전",
+      "차단",
+      "적합"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/SM-W6924.jpg",
+    "estm_score": 3.8,
+    "goods_id": "SM-W6924-029",
+    "goods_nm": "갤럭시 워치 SM-W6924 (실버)",
+    "imported_at": "2024-08-30T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-W6924",
+    "model_name": "갤럭시 워치 SM-W6924 (실버)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-W6924/",
+    "product_category": [
+      "모바일",
+      "웨어러블",
+      "갤럭시 워치"
+    ],
+    "record_index": 29,
+    "release_date": "2025-06-28",
+    "review_content": "",
+    "review_num": 3000,
+    "sale_prc": 1025000.0,
+    "sale_prc1": 1127500.0,
+    "sale_prc2": 922500.0,
+    "sale_prc3": 1230000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "출시년도": "2023년",
+        "호환 OS": "Android 10 이상",
+        "프로세서": "Exynos W920 (1.18GHz 듀얼코어)",
+        "RAM": "1.5 GB",
+        "저장 용량": "16 GB",
+        "디스플레이": "1.4\" Super AMOLED",
+        "배터리 용량": "361 mAh"
+      },
+      "디자인": {
+        "크기": "45 x 10.5 mm",
+        "무게": "30 g",
+        "소재": "알루미늄",
+        "스트랩": "실리콘 20 mm",
+        "방수/방진": "5 ATM + IP68",
+        "내구성": "MIL-STD-810G"
+      },
+      "스마트 기능": {
+        "음성 비서": "Bixby",
+        "음악 재생": "지원",
+        "헬스 모니터링": "심박수, 혈압, 수면 측정",
+        "운동 모드": "90여 종 자동 감지",
+        "긴급 구조 요청": "낙상 감지 SOS"
+      },
+      "배터리/충전": {
+        "사용 시간": "최대 40시간",
+        "충전 방식": "무선 충전",
+        "고속 충전": "지원"
+      }
+    },
+    "stock_qty": 19,
+    "usp_desc": "즉시가열",
+    "web_cd_dc_amt": 37062.15
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "핑크",
+    "created_at": "2023-08-15T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 96,
+    "ctg_rank_rating": 94,
+    "ctg_rank_recommend": 55,
+    "disp_clsf_nm_list": "생활가전>에어컨>무풍에어컨",
+    "disp": [
+      "용량",
+      "냉장실 용량",
+      "870 L"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/AF4509.jpg",
+    "estm_score": 4.1,
+    "goods_id": "AF4509-030",
+    "goods_nm": "무풍에어컨 AF4509 (핑크)",
+    "imported_at": "2023-08-15T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AF4509",
+    "model_name": "무풍에어컨 AF4509 (핑크)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/AF4509/",
+    "product_category": [
+      "생활가전",
+      "에어컨",
+      "무풍에어컨"
+    ],
+    "record_index": 30,
+    "release_date": "2025-03-27",
+    "review_content": "",
+    "review_num": 2121,
+    "sale_prc": 1544000.0,
+    "sale_prc1": 1698400.0,
+    "sale_prc2": 1389600.0,
+    "sale_prc3": 1852800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "냉방 면적": "33㎡",
+        "냉방 능력": "6.5kW",
+        "에너지 효율등급": "1등급"
+      },
+      "냉매 정보": {
+        "냉매 종류": "R32",
+        "냉매 충전량": "0.78kg"
+      },
+      "소음": {
+        "실내기 소음": "35dB",
+        "실외기 소음": "48dB"
+      },
+      "스마트 기능": {
+        "WiFi 제어": "지원",
+        "음성 인식": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "설치 형태": "스탠드형"
+      }
+    },
+    "stock_qty": 409,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 105895.28
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "핑크",
+    "created_at": "2024-09-09T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 25,
+    "ctg_rank_rating": 99,
+    "ctg_rank_recommend": 61,
+    "disp_clsf_nm_list": "주방가전>식기세척기>비스포크 식기세척기",
+    "disp": [
+      "안전",
+      "차단",
+      "강화"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/DW3658.jpg",
+    "estm_score": 4.1,
+    "goods_id": "DW3658-031",
+    "goods_nm": "비스포크 식기세척기 DW3658 (핑크)",
+    "imported_at": "2024-09-09T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "DW3658",
+    "model_name": "비스포크 식기세척기 DW3658 (핑크)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/DW3658/",
+    "product_category": [
+      "주방가전",
+      "식기세척기",
+      "비스포크 식기세척기"
+    ],
+    "record_index": 31,
+    "release_date": "2025-08-03",
+    "review_content": "",
+    "review_num": 1498,
+    "sale_prc": 1617000.0,
+    "sale_prc1": 1778700.0,
+    "sale_prc2": 1455300.0,
+    "sale_prc3": 1940400.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "용량": "12인용",
+        "세척 방식": "회전노즐 고온 분사",
+        "건조 방식": "자동 문열림 건조",
+        "에너지 소비효율 등급": "1등급",
+        "소음": "42 dB"
+      },
+      "설치": {
+        "크기": "598 x 815 x 600 mm",
+        "무게": "45 kg",
+        "설치 방식": "프리스탠딩"
+      },
+      "성능": {
+        "세척 프로그램": "7가지",
+        "인버터 모터": "지원",
+        "전력 소비량": "1800 W",
+        "물 소비량": "12 L"
+      },
+      "스마트": {
+        "Wi-Fi": "지원",
+        "앱 알림": "세척 완료 알림",
+        "자가 진단": "지원"
+      }
+    },
+    "stock_qty": 281,
+    "usp_desc": "슬림 디자인",
+    "web_cd_dc_amt": 86185.53
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "핑크",
+    "created_at": "2024-11-15T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 55,
+    "ctg_rank_rating": 32,
+    "ctg_rank_recommend": 78,
+    "disp_clsf_nm_list": "생활가전>냉장고>비스포크 냉장고",
+    "disp": [
+      "안전",
+      "인증",
+      "적합"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/RR7504.jpg",
+    "estm_score": 4.3,
+    "goods_id": "RR7504-032",
+    "goods_nm": "비스포크 냉장고 RR7504 (핑크)",
+    "imported_at": "2024-11-15T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR7504",
+    "model_name": "비스포크 냉장고 RR7504 (핑크)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/RR7504/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "비스포크 냉장고"
+    ],
+    "record_index": 32,
+    "release_date": "2025-04-09",
+    "review_content": "",
+    "review_num": 2870,
+    "sale_prc": 1041000.0,
+    "sale_prc1": 1145100.0,
+    "sale_prc2": 936900.0,
+    "sale_prc3": 1249200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 81,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 39770.23
+  },
+  {
+    "aisc_yn": "N",
+    "color": "바이올렛",
+    "created_at": "2024-04-07T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 74,
+    "ctg_rank_rating": 59,
+    "ctg_rank_recommend": 86,
+    "disp_clsf_nm_list": "생활가전>냉장고>양문형 냉장고",
+    "disp": [
+      "성능",
+      "주사율",
+      "144 Hz"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/RR1993.jpg",
+    "estm_score": 4.1,
+    "goods_id": "RR1993-033",
+    "goods_nm": "양문형 냉장고 RR1993 (바이올렛)",
+    "imported_at": "2024-04-07T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR1993",
+    "model_name": "양문형 냉장고 RR1993 (바이올렛)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/RR1993/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "양문형 냉장고"
+    ],
+    "record_index": 33,
+    "release_date": "2021-04-24",
+    "review_content": "",
+    "review_num": 543,
+    "sale_prc": 2008000.0,
+    "sale_prc1": 2208800.0,
+    "sale_prc2": 1807200.0,
+    "sale_prc3": 2409600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 426,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 102940.8
+  },
+  {
+    "aisc_yn": "N",
+    "color": "화이트",
+    "created_at": "2024-01-24T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 10,
+    "ctg_rank_rating": 43,
+    "ctg_rank_recommend": 50,
+    "disp_clsf_nm_list": "생활가전>냉장고>양문형 냉장고",
+    "disp": [
+      "스마트",
+      "UWB",
+      "지원"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/RR2405.jpg",
+    "estm_score": 3.9,
+    "goods_id": "RR2405-034",
+    "goods_nm": "양문형 냉장고 RR2405 (화이트)",
+    "imported_at": "2024-01-24T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR2405",
+    "model_name": "양문형 냉장고 RR2405 (화이트)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/RR2405/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "양문형 냉장고"
+    ],
+    "record_index": 34,
+    "release_date": "2024-10-30",
+    "review_content": "",
+    "review_num": 744,
+    "sale_prc": 1019000.0,
+    "sale_prc1": 1120900.0,
+    "sale_prc2": 917100.0,
+    "sale_prc3": 1222800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 124,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 969.25
+  },
+  {
+    "aisc_yn": "N",
+    "color": "블랙",
+    "created_at": "2024-08-25T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 53,
+    "ctg_rank_rating": 57,
+    "ctg_rank_recommend": 9,
+    "disp_clsf_nm_list": "생활가전>에어컨>무풍에어컨",
+    "disp": [
+      "스마트",
+      "UWB",
+      "지원"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/AF9328.jpg",
+    "estm_score": 4.3,
+    "goods_id": "AF9328-035",
+    "goods_nm": "무풍에어컨 AF9328 (블랙)",
+    "imported_at": "2024-08-25T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AF9328",
+    "model_name": "무풍에어컨 AF9328 (블랙)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/AF9328/",
+    "product_category": [
+      "생활가전",
+      "에어컨",
+      "무풍에어컨"
+    ],
+    "record_index": 35,
+    "release_date": "2024-03-01",
+    "review_content": "",
+    "review_num": 3225,
+    "sale_prc": 2434000.0,
+    "sale_prc1": 2677400.0,
+    "sale_prc2": 2190600.0,
+    "sale_prc3": 2920800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "냉방 면적": "33㎡",
+        "냉방 능력": "6.5kW",
+        "에너지 효율등급": "1등급"
+      },
+      "냉매 정보": {
+        "냉매 종류": "R32",
+        "냉매 충전량": "0.78kg"
+      },
+      "소음": {
+        "실내기 소음": "35dB",
+        "실외기 소음": "48dB"
+      },
+      "스마트 기능": {
+        "WiFi 제어": "지원",
+        "음성 인식": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "설치 형태": "스탠드형"
+      }
+    },
+    "stock_qty": 394,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 104615.81
+  },
+  {
+    "aisc_yn": "N",
+    "color": "골드",
+    "created_at": "2024-11-06T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 70,
+    "ctg_rank_rating": 60,
+    "ctg_rank_recommend": 97,
+    "disp_clsf_nm_list": "TV/오디오>사운드바>Q-시리즈",
+    "disp": [
+      "성능",
+      "충전속도",
+      "65 W"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/HW-Q1926.jpg",
+    "estm_score": 4.3,
+    "goods_id": "HW-Q1926-036",
+    "goods_nm": "Q-시리즈 HW-Q1926 (골드)",
+    "imported_at": "2024-11-06T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "HW-Q1926",
+    "model_name": "Q-시리즈 HW-Q1926 (골드)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/HW-Q1926/",
+    "product_category": [
+      "TV/오디오",
+      "사운드바",
+      "Q-시리즈"
+    ],
+    "record_index": 36,
+    "release_date": "2023-09-14",
+    "review_content": "",
+    "review_num": 2440,
+    "sale_prc": 2091000.0,
+    "sale_prc1": 2300100.0,
+    "sale_prc2": 1881900.0,
+    "sale_prc3": 2509200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "화면 크기": "65인치",
+        "해상도": "4K UHD (3840x2160)",
+        "디스플레이 유형": "QLED",
+        "주사율": "120Hz",
+        "HDR": "HDR10+",
+        "밝기": "500니트"
+      },
+      "오디오": {
+        "사운드 출력": "60W 4.2채널",
+        "사운드 기술": "Dolby Atmos"
+      },
+      "입출력": {
+        "HDMI 포트 수": 4,
+        "USB 포트 수": 2,
+        "이더넷": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen",
+        "음성인식": "지원",
+        "WiFi 연결": "Wi-Fi 6 지원"
+      },
+      "디자인": {
+        "베젤 디자인": "슬림",
+        "스탠드 타입": "중앙형",
+        "VESA 마운트 지원": "100x100mm"
+      }
+    },
+    "stock_qty": 100,
+    "usp_desc": "저소음",
+    "web_cd_dc_amt": 128979.18
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그레이",
+    "created_at": "2023-07-01T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 99,
+    "ctg_rank_rating": 98,
+    "ctg_rank_recommend": 83,
+    "disp_clsf_nm_list": "주방가전>식기세척기>비스포크 식기세척기",
+    "disp": [
+      "안전",
+      "보호",
+      "적합"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/DW4621.jpg",
+    "estm_score": 3.8,
+    "goods_id": "DW4621-037",
+    "goods_nm": "비스포크 식기세척기 DW4621 (그레이)",
+    "imported_at": "2023-07-01T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "DW4621",
+    "model_name": "비스포크 식기세척기 DW4621 (그레이)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/DW4621/",
+    "product_category": [
+      "주방가전",
+      "식기세척기",
+      "비스포크 식기세척기"
+    ],
+    "record_index": 37,
+    "release_date": "2022-03-19",
+    "review_content": "",
+    "review_num": 257,
+    "sale_prc": 1855000.0,
+    "sale_prc1": 2040500.0,
+    "sale_prc2": 1669500.0,
+    "sale_prc3": 2226000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "용량": "12인용",
+        "세척 방식": "회전노즐 고온 분사",
+        "건조 방식": "자동 문열림 건조",
+        "에너지 소비효율 등급": "1등급",
+        "소음": "42 dB"
+      },
+      "설치": {
+        "크기": "598 x 815 x 600 mm",
+        "무게": "45 kg",
+        "설치 방식": "프리스탠딩"
+      },
+      "성능": {
+        "세척 프로그램": "7가지",
+        "인버터 모터": "지원",
+        "전력 소비량": "1800 W",
+        "물 소비량": "12 L"
+      },
+      "스마트": {
+        "Wi-Fi": "지원",
+        "앱 알림": "세척 완료 알림",
+        "자가 진단": "지원"
+      }
+    },
+    "stock_qty": 4,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 53337.62
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그레이",
+    "created_at": "2023-05-21T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 62,
+    "ctg_rank_rating": 31,
+    "ctg_rank_recommend": 95,
+    "disp_clsf_nm_list": "모바일>웨어러블>갤럭시 워치",
+    "disp": [
+      "안전",
+      "보호",
+      "강화"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-W7507.jpg",
+    "estm_score": 3.9,
+    "goods_id": "SM-W7507-038",
+    "goods_nm": "갤럭시 워치 SM-W7507 (그레이)",
+    "imported_at": "2023-05-21T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-W7507",
+    "model_name": "갤럭시 워치 SM-W7507 (그레이)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-W7507/",
+    "product_category": [
+      "모바일",
+      "웨어러블",
+      "갤럭시 워치"
+    ],
+    "record_index": 38,
+    "release_date": "2023-05-18",
+    "review_content": "",
+    "review_num": 1633,
+    "sale_prc": 2084000.0,
+    "sale_prc1": 2292400.0,
+    "sale_prc2": 1875600.0,
+    "sale_prc3": 2500800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "출시년도": "2023년",
+        "호환 OS": "Android 10 이상",
+        "프로세서": "Exynos W920 (1.18GHz 듀얼코어)",
+        "RAM": "1.5 GB",
+        "저장 용량": "16 GB",
+        "디스플레이": "1.4\" Super AMOLED",
+        "배터리 용량": "361 mAh"
+      },
+      "디자인": {
+        "크기": "45 x 10.5 mm",
+        "무게": "30 g",
+        "소재": "알루미늄",
+        "스트랩": "실리콘 20 mm",
+        "방수/방진": "5 ATM + IP68",
+        "내구성": "MIL-STD-810G"
+      },
+      "스마트 기능": {
+        "음성 비서": "Bixby",
+        "음악 재생": "지원",
+        "헬스 모니터링": "심박수, 혈압, 수면 측정",
+        "운동 모드": "90여 종 자동 감지",
+        "긴급 구조 요청": "낙상 감지 SOS"
+      },
+      "배터리/충전": {
+        "사용 시간": "최대 40시간",
+        "충전 방식": "무선 충전",
+        "고속 충전": "지원"
+      }
+    },
+    "stock_qty": 388,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 35167.12
+  },
+  {
+    "aisc_yn": "N",
+    "color": "베이지",
+    "created_at": "2024-11-21T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 75,
+    "ctg_rank_rating": 69,
+    "ctg_rank_recommend": 72,
+    "disp_clsf_nm_list": "생활가전>냉장고>양문형 냉장고",
+    "disp": [
+      "용량",
+      "냉장실 용량",
+      "300 L"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/RR7839.jpg",
+    "estm_score": 4.4,
+    "goods_id": "RR7839-039",
+    "goods_nm": "양문형 냉장고 RR7839 (베이지)",
+    "imported_at": "2024-11-21T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR7839",
+    "model_name": "양문형 냉장고 RR7839 (베이지)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/RR7839/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "양문형 냉장고"
+    ],
+    "record_index": 39,
+    "release_date": "2021-07-09",
+    "review_content": "",
+    "review_num": 1712,
+    "sale_prc": 739000.0,
+    "sale_prc1": 812900.0,
+    "sale_prc2": 665100.0,
+    "sale_prc3": 886800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 306,
+    "usp_desc": "초고속 충전",
+    "web_cd_dc_amt": 144499.14
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "레드",
+    "created_at": "2023-05-20T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 22,
+    "ctg_rank_rating": 57,
+    "ctg_rank_recommend": 15,
+    "disp_clsf_nm_list": "생활가전>에어컨>무풍에어컨",
+    "disp": [
+      "용량",
+      "전체 용량",
+      "120 L"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/AF7944.jpg",
+    "estm_score": 3.9,
+    "goods_id": "AF7944-040",
+    "goods_nm": "무풍에어컨 AF7944 (레드)",
+    "imported_at": "2023-05-20T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AF7944",
+    "model_name": "무풍에어컨 AF7944 (레드)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/AF7944/",
+    "product_category": [
+      "생활가전",
+      "에어컨",
+      "무풍에어컨"
+    ],
+    "record_index": 40,
+    "release_date": "2025-06-28",
+    "review_content": "",
+    "review_num": 4355,
+    "sale_prc": 2175000.0,
+    "sale_prc1": 2392500.0,
+    "sale_prc2": 1957500.0,
+    "sale_prc3": 2610000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "냉방 면적": "33㎡",
+        "냉방 능력": "6.5kW",
+        "에너지 효율등급": "1등급"
+      },
+      "냉매 정보": {
+        "냉매 종류": "R32",
+        "냉매 충전량": "0.78kg"
+      },
+      "소음": {
+        "실내기 소음": "35dB",
+        "실외기 소음": "48dB"
+      },
+      "스마트 기능": {
+        "WiFi 제어": "지원",
+        "음성 인식": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "설치 형태": "스탠드형"
+      }
+    },
+    "stock_qty": 24,
+    "usp_desc": "슬림 디자인",
+    "web_cd_dc_amt": 71064.82
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "그린",
+    "created_at": "2025-05-29T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 32,
+    "ctg_rank_rating": 65,
+    "ctg_rank_recommend": 70,
+    "disp_clsf_nm_list": "모바일>태블릿>갤럭시 탭",
+    "disp": [
+      "디자인",
+      "도어",
+      "바 핸들"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-T6106.jpg",
+    "estm_score": 3.6,
+    "goods_id": "SM-T6106-041",
+    "goods_nm": "갤럭시 탭 SM-T6106 (그린)",
+    "imported_at": "2025-05-29T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-T6106",
+    "model_name": "갤럭시 탭 SM-T6106 (그린)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/SM-T6106/",
+    "product_category": [
+      "모바일",
+      "태블릿",
+      "갤럭시 탭"
+    ],
+    "record_index": 41,
+    "release_date": "2025-06-14",
+    "review_content": "",
+    "review_num": 914,
+    "sale_prc": 885000.0,
+    "sale_prc1": 973500.0,
+    "sale_prc2": 796500.0,
+    "sale_prc3": 1062000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "디스플레이": "12.4인치 AMOLED",
+        "무게": "610g",
+        "색상": "그라파이트"
+      },
+      "성능": {
+        "CPU": "Snapdragon 8 Gen 2",
+        "RAM": "8GB",
+        "저장 용량": "256GB"
+      },
+      "연결성": {
+        "WiFi": "6E",
+        "블루투스": "5.2",
+        "5G": "지원"
+      },
+      "기타": {
+        "펜 지원": "S Pen 포함",
+        "운영체제": "Android 13"
+      }
+    },
+    "stock_qty": 427,
+    "usp_desc": "슬림 디자인",
+    "web_cd_dc_amt": 53238.49
+  },
+  {
+    "aisc_yn": "N",
+    "color": "레드",
+    "created_at": "2023-07-24T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 70,
+    "ctg_rank_rating": 6,
+    "ctg_rank_recommend": 85,
+    "disp_clsf_nm_list": "생활가전>냉장고>양문형 냉장고",
+    "disp": [
+      "디자인",
+      "디스플레이 타입",
+      "N/A"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/RR4718.jpg",
+    "estm_score": 4.5,
+    "goods_id": "RR4718-042",
+    "goods_nm": "양문형 냉장고 RR4718 (레드)",
+    "imported_at": "2023-07-24T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "RR4718",
+    "model_name": "양문형 냉장고 RR4718 (레드)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/RR4718/",
+    "product_category": [
+      "생활가전",
+      "냉장고",
+      "양문형 냉장고"
+    ],
+    "record_index": 42,
+    "release_date": "2024-06-03",
+    "review_content": "",
+    "review_num": 50,
+    "sale_prc": 1555000.0,
+    "sale_prc1": 1710500.0,
+    "sale_prc2": 1399500.0,
+    "sale_prc3": 1866000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "도어 형식": "양문형",
+        "도어 개수": "2개",
+        "냉각 방식": "멀티 에어 플로우",
+        "컴프레서": "디지털 인버터",
+        "냉매": "R-600a",
+        "에너지 소비효율 등급": "1등급"
+      },
+      "디자인": {
+        "색상": "글래스 핑크",
+        "마감": "무광 메탈",
+        "도어 재질": "메탈",
+        "핸들 타입": "매립형 핸들",
+        "디스플레이 타입": "LED 디스플레이",
+        "내부 조명": "LED 라이팅"
+      },
+      "설치": {
+        "크기(폭x높이x깊이)": "912 x 1780 x 716 mm",
+        "무게": "120 kg",
+        "설치 방식": "프리스탠딩",
+        "빌트인 가능": "불가능",
+        "문 열림 방향": "양쪽 (French Door)",
+        "전원 요구사항": "220V / 60Hz"
+      }
+    },
+    "stock_qty": 418,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 76872.96
+  },
+  {
+    "aisc_yn": "N",
+    "color": "핑크",
+    "created_at": "2025-09-21T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 31,
+    "ctg_rank_rating": 81,
+    "ctg_rank_recommend": 1,
+    "disp_clsf_nm_list": "생활가전>건조기>그랑데 건조기",
+    "disp": [
+      "용량",
+      "배터리 용량",
+      "490 mAh"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/DV8659.jpg",
+    "estm_score": 3.9,
+    "goods_id": "DV8659-043",
+    "goods_nm": "그랑데 건조기 DV8659 (핑크)",
+    "imported_at": "2025-09-21T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "DV8659",
+    "model_name": "그랑데 건조기 DV8659 (핑크)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/DV8659/",
+    "product_category": [
+      "생활가전",
+      "건조기",
+      "그랑데 건조기"
+    ],
+    "record_index": 43,
+    "release_date": "2023-10-16",
+    "review_content": "",
+    "review_num": 119,
+    "sale_prc": 2073000.0,
+    "sale_prc1": 2280300.0,
+    "sale_prc2": 1865700.0,
+    "sale_prc3": 2487600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "건조 용량": "16 kg",
+        "건조 방식": "히트펌프",
+        "모터": "인버터",
+        "콘덴서": "자동 세척"
+      },
+      "주요 기능": {
+        "AI 건조": "지원",
+        "구김 방지": "지원",
+        "예약 건조": "지원"
+      }
+    },
+    "stock_qty": 256,
+    "usp_desc": "슬림 디자인",
+    "web_cd_dc_amt": 14421.43
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그린",
+    "created_at": "2024-09-03T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 90,
+    "ctg_rank_rating": 48,
+    "ctg_rank_recommend": 32,
+    "disp_clsf_nm_list": "IT>모니터>오디세이 G",
+    "disp": [
+      "안전",
+      "인증",
+      "적합"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/LS2501.jpg",
+    "estm_score": 4.6,
+    "goods_id": "LS2501-044",
+    "goods_nm": "오디세이 G LS2501 (그린)",
+    "imported_at": "2024-09-03T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "LS2501",
+    "model_name": "오디세이 G LS2501 (그린)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/LS2501/",
+    "product_category": [
+      "IT",
+      "모니터",
+      "오디세이 G"
+    ],
+    "record_index": 44,
+    "release_date": "2021-04-21",
+    "review_content": "",
+    "review_num": 1384,
+    "sale_prc": 1461000.0,
+    "sale_prc1": 1607100.0,
+    "sale_prc2": 1314900.0,
+    "sale_prc3": 1753200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "패널 타입": "VA",
+        "해상도": "2560 x 1440",
+        "화면 크기": "32 인치",
+        "베젤": "슬림",
+        "색상": "블랙"
+      },
+      "성능": {
+        "주사율": "165Hz",
+        "응답속도": "1ms",
+        "명암비": "3000:1",
+        "밝기": "350cd/m²"
+      },
+      "연결성": {
+        "HDMI 포트": "2개",
+        "DP 포트": "1개",
+        "USB 허브": "지원",
+        "오디오 출력": "지원"
+      },
+      "스마트 기능": {
+        "SmartThings 연동": "지원",
+        "Bixby 지원": "미지원"
+      }
+    },
+    "stock_qty": 415,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 67103.64
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "화이트",
+    "created_at": "2024-12-22T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 21,
+    "ctg_rank_rating": 59,
+    "ctg_rank_recommend": 44,
+    "disp_clsf_nm_list": "모바일>웨어러블>갤럭시 워치",
+    "disp": [
+      "스마트",
+      "UWB",
+      "지원"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-W8707.jpg",
+    "estm_score": 4.4,
+    "goods_id": "SM-W8707-045",
+    "goods_nm": "갤럭시 워치 SM-W8707 (화이트)",
+    "imported_at": "2024-12-22T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-W8707",
+    "model_name": "갤럭시 워치 SM-W8707 (화이트)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-W8707/",
+    "product_category": [
+      "모바일",
+      "웨어러블",
+      "갤럭시 워치"
+    ],
+    "record_index": 45,
+    "release_date": "2021-09-20",
+    "review_content": "",
+    "review_num": 4242,
+    "sale_prc": 1176000.0,
+    "sale_prc1": 1293600.0,
+    "sale_prc2": 1058400.0,
+    "sale_prc3": 1411200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "출시년도": "2023년",
+        "호환 OS": "Android 10 이상",
+        "프로세서": "Exynos W920 (1.18GHz 듀얼코어)",
+        "RAM": "1.5 GB",
+        "저장 용량": "16 GB",
+        "디스플레이": "1.4\" Super AMOLED",
+        "배터리 용량": "361 mAh"
+      },
+      "디자인": {
+        "크기": "45 x 10.5 mm",
+        "무게": "30 g",
+        "소재": "알루미늄",
+        "스트랩": "실리콘 20 mm",
+        "방수/방진": "5 ATM + IP68",
+        "내구성": "MIL-STD-810G"
+      },
+      "스마트 기능": {
+        "음성 비서": "Bixby",
+        "음악 재생": "지원",
+        "헬스 모니터링": "심박수, 혈압, 수면 측정",
+        "운동 모드": "90여 종 자동 감지",
+        "긴급 구조 요청": "낙상 감지 SOS"
+      },
+      "배터리/충전": {
+        "사용 시간": "최대 40시간",
+        "충전 방식": "무선 충전",
+        "고속 충전": "지원"
+      }
+    },
+    "stock_qty": 85,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 34293.91
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "블루",
+    "created_at": "2025-01-05T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 100,
+    "ctg_rank_rating": 73,
+    "ctg_rank_recommend": 49,
+    "disp_clsf_nm_list": "생활가전>청소기>비스포크 제트",
+    "disp": [
+      "설치",
+      "스탠드",
+      "가능"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/VS1326.jpg",
+    "estm_score": 4.2,
+    "goods_id": "VS1326-046",
+    "goods_nm": "비스포크 제트 VS1326 (블루)",
+    "imported_at": "2025-01-05T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "VS1326",
+    "model_name": "비스포크 제트 VS1326 (블루)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/VS1326/",
+    "product_category": [
+      "생활가전",
+      "청소기",
+      "비스포크 제트"
+    ],
+    "record_index": 46,
+    "release_date": "2024-07-26",
+    "review_content": "",
+    "review_num": 2799,
+    "sale_prc": 1591000.0,
+    "sale_prc1": 1750100.0,
+    "sale_prc2": 1431900.0,
+    "sale_prc3": 1909200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디자인": {
+        "타입": "스틱형",
+        "색상": "화이트",
+        "무게": "2.5kg"
+      },
+      "성능": {
+        "흡입력": "210W",
+        "배터리 사용 시간": "60분",
+        "충전 시간": "3시간",
+        "소음": "72dB"
+      },
+      "편의 기능": {
+        "먼지통 용량": "0.8L",
+        "LED 라이트": "지원",
+        "셀프 스탠딩": "지원"
+      },
+      "스마트 기능": {
+        "SmartThings 연동": "지원",
+        "Bixby 지원": "지원"
+      }
+    },
+    "stock_qty": 108,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 91658.01
+  },
+  {
+    "aisc_yn": "N",
+    "color": "블랙",
+    "created_at": "2023-05-29T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 45,
+    "ctg_rank_rating": 4,
+    "ctg_rank_recommend": 96,
+    "disp_clsf_nm_list": "생활가전>에어컨>무풍에어컨",
+    "disp": [
+      "용량",
+      "전체 용량",
+      "120 L"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/AF9534.jpg",
+    "estm_score": 4.1,
+    "goods_id": "AF9534-047",
+    "goods_nm": "무풍에어컨 AF9534 (블랙)",
+    "imported_at": "2023-05-29T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AF9534",
+    "model_name": "무풍에어컨 AF9534 (블랙)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/AF9534/",
+    "product_category": [
+      "생활가전",
+      "에어컨",
+      "무풍에어컨"
+    ],
+    "record_index": 47,
+    "release_date": "2024-01-16",
+    "review_content": "",
+    "review_num": 4990,
+    "sale_prc": 1343000.0,
+    "sale_prc1": 1477300.0,
+    "sale_prc2": 1208700.0,
+    "sale_prc3": 1611600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "냉방 면적": "33㎡",
+        "냉방 능력": "6.5kW",
+        "에너지 효율등급": "1등급"
+      },
+      "냉매 정보": {
+        "냉매 종류": "R32",
+        "냉매 충전량": "0.78kg"
+      },
+      "소음": {
+        "실내기 소음": "35dB",
+        "실외기 소음": "48dB"
+      },
+      "스마트 기능": {
+        "WiFi 제어": "지원",
+        "음성 인식": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "설치 형태": "스탠드형"
+      }
+    },
+    "stock_qty": 383,
+    "usp_desc": "슬림 디자인",
+    "web_cd_dc_amt": 1468.83
+  },
+  {
+    "aisc_yn": "N",
+    "color": "핑크",
+    "created_at": "2025-04-05T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 74,
+    "ctg_rank_rating": 70,
+    "ctg_rank_recommend": 53,
+    "disp_clsf_nm_list": "주방가전>식기세척기>비스포크 식기세척기",
+    "disp": [
+      "성능",
+      "컴프레서",
+      "N/A"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/DW3045.jpg",
+    "estm_score": 3.5,
+    "goods_id": "DW3045-048",
+    "goods_nm": "비스포크 식기세척기 DW3045 (핑크)",
+    "imported_at": "2025-04-05T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "DW3045",
+    "model_name": "비스포크 식기세척기 DW3045 (핑크)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/DW3045/",
+    "product_category": [
+      "주방가전",
+      "식기세척기",
+      "비스포크 식기세척기"
+    ],
+    "record_index": 48,
+    "release_date": "2024-05-05",
+    "review_content": "",
+    "review_num": 2907,
+    "sale_prc": 905000.0,
+    "sale_prc1": 995500.0,
+    "sale_prc2": 814500.0,
+    "sale_prc3": 1086000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "용량": "12인용",
+        "세척 방식": "회전노즐 고온 분사",
+        "건조 방식": "자동 문열림 건조",
+        "에너지 소비효율 등급": "1등급",
+        "소음": "42 dB"
+      },
+      "설치": {
+        "크기": "598 x 815 x 600 mm",
+        "무게": "45 kg",
+        "설치 방식": "프리스탠딩"
+      },
+      "성능": {
+        "세척 프로그램": "7가지",
+        "인버터 모터": "지원",
+        "전력 소비량": "1800 W",
+        "물 소비량": "12 L"
+      },
+      "스마트": {
+        "Wi-Fi": "지원",
+        "앱 알림": "세척 완료 알림",
+        "자가 진단": "지원"
+      }
+    },
+    "stock_qty": 238,
+    "usp_desc": "메탈쿨링",
+    "web_cd_dc_amt": 56752.52
+  },
+  {
+    "aisc_yn": "N",
+    "color": "바이올렛",
+    "created_at": "2024-05-26T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 10,
+    "ctg_rank_rating": 80,
+    "ctg_rank_recommend": 36,
+    "disp_clsf_nm_list": "생활가전>세탁기>버블세탁기",
+    "disp": [
+      "스마트",
+      "스마트싱스",
+      "미지원"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/WW8570.jpg",
+    "estm_score": 3.9,
+    "goods_id": "WW8570-049",
+    "goods_nm": "버블세탁기 WW8570 (바이올렛)",
+    "imported_at": "2024-05-26T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "WW8570",
+    "model_name": "버블세탁기 WW8570 (바이올렛)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/WW8570/",
+    "product_category": [
+      "생활가전",
+      "세탁기",
+      "버블세탁기"
+    ],
+    "record_index": 49,
+    "release_date": "2021-11-08",
+    "review_content": "",
+    "review_num": 2339,
+    "sale_prc": 1597000.0,
+    "sale_prc1": 1756700.0,
+    "sale_prc2": 1437300.0,
+    "sale_prc3": 1916400.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "세탁 용량": "21 kg",
+        "세탁 방식": "드럼 세탁기",
+        "모터": "디지털 인버터 DD 모터",
+        "최대 회전속도": "1200 RPM"
+      },
+      "주요 기능": {
+        "버블 세탁": "지원",
+        "AI 세탁": "지원",
+        "스팀 살균": "지원"
+      }
+    },
+    "stock_qty": 333,
+    "usp_desc": "저소음",
+    "web_cd_dc_amt": 107231.21
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그린",
+    "created_at": "2023-11-22T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 66,
+    "ctg_rank_rating": 33,
+    "ctg_rank_recommend": 96,
+    "disp_clsf_nm_list": "TV/오디오>사운드바>Q-시리즈",
+    "disp": [
+      "설치",
+      "스탠드",
+      "가능"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/HW-Q6800.jpg",
+    "estm_score": 4.4,
+    "goods_id": "HW-Q6800-050",
+    "goods_nm": "Q-시리즈 HW-Q6800 (그린)",
+    "imported_at": "2023-11-22T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "HW-Q6800",
+    "model_name": "Q-시리즈 HW-Q6800 (그린)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/HW-Q6800/",
+    "product_category": [
+      "TV/오디오",
+      "사운드바",
+      "Q-시리즈"
+    ],
+    "record_index": 50,
+    "release_date": "2021-04-10",
+    "review_content": "",
+    "review_num": 1789,
+    "sale_prc": 1000000.0,
+    "sale_prc1": 1100000.0,
+    "sale_prc2": 900000.0,
+    "sale_prc3": 1200000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "화면 크기": "65인치",
+        "해상도": "4K UHD (3840x2160)",
+        "디스플레이 유형": "QLED",
+        "주사율": "120Hz",
+        "HDR": "HDR10+",
+        "밝기": "500니트"
+      },
+      "오디오": {
+        "사운드 출력": "60W 4.2채널",
+        "사운드 기술": "Dolby Atmos"
+      },
+      "입출력": {
+        "HDMI 포트 수": 4,
+        "USB 포트 수": 2,
+        "이더넷": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen",
+        "음성인식": "지원",
+        "WiFi 연결": "Wi-Fi 6 지원"
+      },
+      "디자인": {
+        "베젤 디자인": "슬림",
+        "스탠드 타입": "중앙형",
+        "VESA 마운트 지원": "100x100mm"
+      }
+    },
+    "stock_qty": 112,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 13518.47
+  },
+  {
+    "aisc_yn": "N",
+    "color": "베이지",
+    "created_at": "2024-01-16T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 21,
+    "ctg_rank_rating": 92,
+    "ctg_rank_recommend": 84,
+    "disp_clsf_nm_list": "TV/오디오>TV>OLED",
+    "disp": [
+      "디자인",
+      "패널",
+      "N/A"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/QN6734.jpg",
+    "estm_score": 3.9,
+    "goods_id": "QN6734-051",
+    "goods_nm": "OLED QN6734 (베이지)",
+    "imported_at": "2024-01-16T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "QN6734",
+    "model_name": "OLED QN6734 (베이지)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/QN6734/",
+    "product_category": [
+      "TV/오디오",
+      "TV",
+      "OLED"
+    ],
+    "record_index": 51,
+    "release_date": "2025-03-06",
+    "review_content": "",
+    "review_num": 915,
+    "sale_prc": 838000.0,
+    "sale_prc1": 921800.0,
+    "sale_prc2": 754200.0,
+    "sale_prc3": 1005600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "모델 연도": "2024년",
+        "화면 크기": "65인치",
+        "해상도": "4K UHD",
+        "디스플레이": "OLED",
+        "화면 형태": "평면"
+      },
+      "사운드": {
+        "스피커 출력": "40 W",
+        "채널 구성": "2.1채널",
+        "음향 기술": "돌비 Atmos",
+        "Q-심포니": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen OS",
+        "앱 지원": "넷플릭스, YouTube 등",
+        "IoT 연동": "스마트싱스 지원",
+        "모바일 미러링": "지원"
+      }
+    },
+    "stock_qty": 279,
+    "usp_desc": "저소음",
+    "web_cd_dc_amt": 31555.9
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "바이올렛",
+    "created_at": "2025-03-20T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 14,
+    "ctg_rank_rating": 88,
+    "ctg_rank_recommend": 74,
+    "disp_clsf_nm_list": "TV/오디오>사운드바>Q-시리즈",
+    "disp": [
+      "용량",
+      "전체 용량",
+      "200 L"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/HW-Q9702.jpg",
+    "estm_score": 4.2,
+    "goods_id": "HW-Q9702-052",
+    "goods_nm": "Q-시리즈 HW-Q9702 (바이올렛)",
+    "imported_at": "2025-03-20T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "HW-Q9702",
+    "model_name": "Q-시리즈 HW-Q9702 (바이올렛)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/HW-Q9702/",
+    "product_category": [
+      "TV/오디오",
+      "사운드바",
+      "Q-시리즈"
+    ],
+    "record_index": 52,
+    "release_date": "2023-04-17",
+    "review_content": "",
+    "review_num": 269,
+    "sale_prc": 1178000.0,
+    "sale_prc1": 1295800.0,
+    "sale_prc2": 1060200.0,
+    "sale_prc3": 1413600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "화면 크기": "65인치",
+        "해상도": "4K UHD (3840x2160)",
+        "디스플레이 유형": "QLED",
+        "주사율": "120Hz",
+        "HDR": "HDR10+",
+        "밝기": "500니트"
+      },
+      "오디오": {
+        "사운드 출력": "60W 4.2채널",
+        "사운드 기술": "Dolby Atmos"
+      },
+      "입출력": {
+        "HDMI 포트 수": 4,
+        "USB 포트 수": 2,
+        "이더넷": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen",
+        "음성인식": "지원",
+        "WiFi 연결": "Wi-Fi 6 지원"
+      },
+      "디자인": {
+        "베젤 디자인": "슬림",
+        "스탠드 타입": "중앙형",
+        "VESA 마운트 지원": "100x100mm"
+      }
+    },
+    "stock_qty": 293,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 128757.25
+  },
+  {
+    "aisc_yn": "N",
+    "color": "그레이",
+    "created_at": "2023-08-08T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 11,
+    "ctg_rank_rating": 84,
+    "ctg_rank_recommend": 7,
+    "disp_clsf_nm_list": "주방가전>전자레인지>세라믹 전자레인지",
+    "disp": [
+      "용량",
+      "전체 용량",
+      "120 L"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/MS7021.jpg",
+    "estm_score": 3.5,
+    "goods_id": "MS7021-053",
+    "goods_nm": "세라믹 전자레인지 MS7021 (그레이)",
+    "imported_at": "2023-08-08T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "MS7021",
+    "model_name": "세라믹 전자레인지 MS7021 (그레이)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/MS7021/",
+    "product_category": [
+      "주방가전",
+      "전자레인지",
+      "세라믹 전자레인지"
+    ],
+    "record_index": 53,
+    "release_date": "2022-11-11",
+    "review_content": "",
+    "review_num": 4492,
+    "sale_prc": 2071000.0,
+    "sale_prc1": 2278100.0,
+    "sale_prc2": 1863900.0,
+    "sale_prc3": 2485200.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "용량": "23 L",
+        "출력": "800 W",
+        "전원": "220V / 60Hz",
+        "조작 방식": "다이얼 + 버튼",
+        "도어 방식": "푸시 버튼"
+      },
+      "기능": {
+        "자동 요리 메뉴": "20가지",
+        "해동 기능": "지원",
+        "타이머": "최대 99분",
+        "아기 이유식 모드": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "재질": "세라믹",
+        "디스플레이": "LED"
+      },
+      "크기/무게": {
+        "크기": "489 x 275 x 374 mm",
+        "무게": "12 kg"
+      }
+    },
+    "stock_qty": 129,
+    "usp_desc": "초고속 충전",
+    "web_cd_dc_amt": 130459.67
+  },
+  {
+    "aisc_yn": "N",
+    "color": "바이올렛",
+    "created_at": "2023-08-01T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 35,
+    "ctg_rank_rating": 94,
+    "ctg_rank_recommend": 3,
+    "disp_clsf_nm_list": "모바일>스마트폰>갤럭시 Z(폴더블)",
+    "disp": [
+      "성능",
+      "컴프레서",
+      "디지털 인버터"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-S6488.jpg",
+    "estm_score": 3.6,
+    "goods_id": "SM-S6488-054",
+    "goods_nm": "갤럭시 Z(폴더블) SM-S6488 (바이올렛)",
+    "imported_at": "2023-08-01T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-S6488",
+    "model_name": "갤럭시 Z(폴더블) SM-S6488 (바이올렛)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-S6488/",
+    "product_category": [
+      "모바일",
+      "스마트폰",
+      "갤럭시 Z(폴더블)"
+    ],
+    "record_index": 54,
+    "release_date": "2021-09-29",
+    "review_content": "",
+    "review_num": 4085,
+    "sale_prc": 2193000.0,
+    "sale_prc1": 2412300.0,
+    "sale_prc2": 1973700.0,
+    "sale_prc3": 2631600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "크기": "6.5인치",
+        "종류": "AMOLED",
+        "해상도": "FHD+",
+        "주사율": "120Hz"
+      },
+      "카메라": {
+        "후면 카메라": "1억800만 + 1200만 + 1000만 화소",
+        "전면 카메라": "1000만 화소"
+      },
+      "성능": {
+        "프로세서": "Exynos 2200",
+        "RAM": "12GB",
+        "저장용량": "256GB"
+      },
+      "배터리": {
+        "용량": "4500mAh",
+        "고속충전": "지원",
+        "무선충전": "지원"
+      },
+      "연결성": {
+        "5G": "지원",
+        "WiFi": "Wi-Fi 6",
+        "Bluetooth": "5.2"
+      }
+    },
+    "stock_qty": 190,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 77769.33
+  },
+  {
+    "aisc_yn": "N",
+    "color": "실버",
+    "created_at": "2024-08-05T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 14,
+    "ctg_rank_rating": 86,
+    "ctg_rank_recommend": 62,
+    "disp_clsf_nm_list": "모바일>오디오>갤럭시 버즈",
+    "disp": [
+      "성능",
+      "컴프레서",
+      "N/A"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-B4766.jpg",
+    "estm_score": 4.1,
+    "goods_id": "SM-B4766-055",
+    "goods_nm": "갤럭시 버즈 SM-B4766 (실버)",
+    "imported_at": "2024-08-05T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-B4766",
+    "model_name": "갤럭시 버즈 SM-B4766 (실버)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/SM-B4766/",
+    "product_category": [
+      "모바일",
+      "오디오",
+      "갤럭시 버즈"
+    ],
+    "record_index": 55,
+    "release_date": "2024-10-22",
+    "review_content": "",
+    "review_num": 1935,
+    "sale_prc": 2033000.0,
+    "sale_prc1": 2236300.0,
+    "sale_prc2": 1829700.0,
+    "sale_prc3": 2439600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "출력": "150 W",
+        "채널": "2채널",
+        "방수 등급": "IPX4"
+      },
+      "스마트 기능": {
+        "전용 앱": "SmartThings 지원",
+        "EQ 설정": "앱 연동 조절"
+      }
+    },
+    "stock_qty": 316,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 52676.97
+  },
+  {
+    "aisc_yn": "N",
+    "color": "베이지",
+    "created_at": "2025-04-05T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 1,
+    "ctg_rank_rating": 70,
+    "ctg_rank_recommend": 73,
+    "disp_clsf_nm_list": "모바일>오디오>갤럭시 버즈",
+    "disp": [
+      "스마트",
+      "WiFi",
+      "지원"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-B5199.jpg",
+    "estm_score": 3.6,
+    "goods_id": "SM-B5199-056",
+    "goods_nm": "갤럭시 버즈 SM-B5199 (베이지)",
+    "imported_at": "2025-04-05T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-B5199",
+    "model_name": "갤럭시 버즈 SM-B5199 (베이지)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-B5199/",
+    "product_category": [
+      "모바일",
+      "오디오",
+      "갤럭시 버즈"
+    ],
+    "record_index": 56,
+    "release_date": "2021-02-18",
+    "review_content": "",
+    "review_num": 1020,
+    "sale_prc": 579000.0,
+    "sale_prc1": 636900.0,
+    "sale_prc2": 521100.0,
+    "sale_prc3": 694800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "출력": "150 W",
+        "채널": "2채널",
+        "방수 등급": "IPX4"
+      },
+      "스마트 기능": {
+        "전용 앱": "SmartThings 지원",
+        "EQ 설정": "앱 연동 조절"
+      }
+    },
+    "stock_qty": 243,
+    "usp_desc": "고주사율 디스플레이",
+    "web_cd_dc_amt": 36302.94
+  },
+  {
+    "aisc_yn": "N",
+    "color": "화이트",
+    "created_at": "2024-09-03T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 54,
+    "ctg_rank_rating": 97,
+    "ctg_rank_recommend": 81,
+    "disp_clsf_nm_list": "TV/오디오>TV>OLED",
+    "disp": [
+      "설치",
+      "설치 타입",
+      "불가"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/QN5982.jpg",
+    "estm_score": 3.5,
+    "goods_id": "QN5982-057",
+    "goods_nm": "OLED QN5982 (화이트)",
+    "imported_at": "2024-09-03T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "QN5982",
+    "model_name": "OLED QN5982 (화이트)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/QN5982/",
+    "product_category": [
+      "TV/오디오",
+      "TV",
+      "OLED"
+    ],
+    "record_index": 57,
+    "release_date": "2025-05-20",
+    "review_content": "",
+    "review_num": 3787,
+    "sale_prc": 1070000.0,
+    "sale_prc1": 1177000.0,
+    "sale_prc2": 963000.0,
+    "sale_prc3": 1284000.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "모델 연도": "2024년",
+        "화면 크기": "65인치",
+        "해상도": "4K UHD",
+        "디스플레이": "OLED",
+        "화면 형태": "평면"
+      },
+      "사운드": {
+        "스피커 출력": "40 W",
+        "채널 구성": "2.1채널",
+        "음향 기술": "돌비 Atmos",
+        "Q-심포니": "지원"
+      },
+      "스마트 기능": {
+        "운영체제": "Tizen OS",
+        "앱 지원": "넷플릭스, YouTube 등",
+        "IoT 연동": "스마트싱스 지원",
+        "모바일 미러링": "지원"
+      }
+    },
+    "stock_qty": 53,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 90043.71
+  },
+  {
+    "aisc_yn": "N",
+    "color": "블루",
+    "created_at": "2023-09-14T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 20,
+    "ctg_rank_rating": 68,
+    "ctg_rank_recommend": 75,
+    "disp_clsf_nm_list": "생활가전>에어컨>무풍에어컨",
+    "disp": [
+      "디자인",
+      "디스플레이 타입",
+      "N/A"
+    ],
+    "div_pay_apl_yn": "N",
+    "dlgt_img_url": "https://images.samsung.com/AF7490.jpg",
+    "estm_score": 4.5,
+    "goods_id": "AF7490-058",
+    "goods_nm": "무풍에어컨 AF7490 (블루)",
+    "imported_at": "2023-09-14T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "AF7490",
+    "model_name": "무풍에어컨 AF7490 (블루)",
+    "on_sale": "Y",
+    "pd_url": "https://www.samsung.com/kr/product/AF7490/",
+    "product_category": [
+      "생활가전",
+      "에어컨",
+      "무풍에어컨"
+    ],
+    "record_index": 58,
+    "release_date": "2021-02-23",
+    "review_content": "",
+    "review_num": 696,
+    "sale_prc": 1159000.0,
+    "sale_prc1": 1274900.0,
+    "sale_prc2": 1043100.0,
+    "sale_prc3": 1390800.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "냉방 면적": "33㎡",
+        "냉방 능력": "6.5kW",
+        "에너지 효율등급": "1등급"
+      },
+      "냉매 정보": {
+        "냉매 종류": "R32",
+        "냉매 충전량": "0.78kg"
+      },
+      "소음": {
+        "실내기 소음": "35dB",
+        "실외기 소음": "48dB"
+      },
+      "스마트 기능": {
+        "WiFi 제어": "지원",
+        "음성 인식": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "설치 형태": "스탠드형"
+      }
+    },
+    "stock_qty": 172,
+    "usp_desc": "즉시가열",
+    "web_cd_dc_amt": 97051.8
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "블루",
+    "created_at": "2024-04-29T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 9,
+    "ctg_rank_rating": 70,
+    "ctg_rank_recommend": 93,
+    "disp_clsf_nm_list": "모바일>스마트폰>갤럭시 Z(폴더블)",
+    "disp": [
+      "성능",
+      "소비전력",
+      "71 kWh"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/SM-S3738.jpg",
+    "estm_score": 4.2,
+    "goods_id": "SM-S3738-059",
+    "goods_nm": "갤럭시 Z(폴더블) SM-S3738 (블루)",
+    "imported_at": "2024-04-29T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "SM-S3738",
+    "model_name": "갤럭시 Z(폴더블) SM-S3738 (블루)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/SM-S3738/",
+    "product_category": [
+      "모바일",
+      "스마트폰",
+      "갤럭시 Z(폴더블)"
+    ],
+    "record_index": 59,
+    "release_date": "2021-02-09",
+    "review_content": "",
+    "review_num": 1566,
+    "sale_prc": 1908000.0,
+    "sale_prc1": 2098800.0,
+    "sale_prc2": 1717200.0,
+    "sale_prc3": 2289600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "디스플레이": {
+        "크기": "6.5인치",
+        "종류": "AMOLED",
+        "해상도": "FHD+",
+        "주사율": "120Hz"
+      },
+      "카메라": {
+        "후면 카메라": "1억800만 + 1200만 + 1000만 화소",
+        "전면 카메라": "1000만 화소"
+      },
+      "성능": {
+        "프로세서": "Exynos 2200",
+        "RAM": "12GB",
+        "저장용량": "256GB"
+      },
+      "배터리": {
+        "용량": "4500mAh",
+        "고속충전": "지원",
+        "무선충전": "지원"
+      },
+      "연결성": {
+        "5G": "지원",
+        "WiFi": "Wi-Fi 6",
+        "Bluetooth": "5.2"
+      }
+    },
+    "stock_qty": 266,
+    "usp_desc": "AI 코스",
+    "web_cd_dc_amt": 38385.07
+  },
+  {
+    "aisc_yn": "Y",
+    "color": "블루",
+    "created_at": "2024-02-12T10:18:30Z",
+    "cstrt_mdl_codes": "",
+    "ctg_rank_quantity": 52,
+    "ctg_rank_rating": 12,
+    "ctg_rank_recommend": 2,
+    "disp_clsf_nm_list": "주방가전>전자레인지>세라믹 전자레인지",
+    "disp": [
+      "용량",
+      "전체 용량",
+      "200 L"
+    ],
+    "div_pay_apl_yn": "Y",
+    "dlgt_img_url": "https://images.samsung.com/MS7948.jpg",
+    "estm_score": 4.7,
+    "goods_id": "MS7948-060",
+    "goods_nm": "세라믹 전자레인지 MS7948 (블루)",
+    "imported_at": "2024-02-12T10:18:30Z",
+    "imported_from": "samsung.com",
+    "mdl_code": "MS7948",
+    "model_name": "세라믹 전자레인지 MS7948 (블루)",
+    "on_sale": "N",
+    "pd_url": "https://www.samsung.com/kr/product/MS7948/",
+    "product_category": [
+      "주방가전",
+      "전자레인지",
+      "세라믹 전자레인지"
+    ],
+    "record_index": 60,
+    "release_date": "2021-11-10",
+    "review_content": "",
+    "review_num": 4148,
+    "sale_prc": 2123000.0,
+    "sale_prc1": 2335300.0,
+    "sale_prc2": 1910700.0,
+    "sale_prc3": 2547600.0,
+    "show_yn": "Y",
+    "site_cd": "SEC",
+    "source_file": "samsung_catalog_mock",
+    "spec": {
+      "기본 사양": {
+        "용량": "23 L",
+        "출력": "800 W",
+        "전원": "220V / 60Hz",
+        "조작 방식": "다이얼 + 버튼",
+        "도어 방식": "푸시 버튼"
+      },
+      "기능": {
+        "자동 요리 메뉴": "20가지",
+        "해동 기능": "지원",
+        "타이머": "최대 99분",
+        "아기 이유식 모드": "지원"
+      },
+      "디자인": {
+        "색상": "화이트",
+        "재질": "세라믹",
+        "디스플레이": "LED"
+      },
+      "크기/무게": {
+        "크기": "489 x 275 x 374 mm",
+        "무게": "12 kg"
+      }
+    },
+    "stock_qty": 153,
+    "usp_desc": "무풍 냉방",
+    "web_cd_dc_amt": 131889.38
+  }
+]
